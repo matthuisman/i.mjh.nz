@@ -197,73 +197,6 @@
     <display-name>DW English</display-name>
     <icon src="https://www.dw.com/images/icons/favicon-540x540.png"/>
   </channel>
-  <programme start="20261212114500 +0000" stop="20261212123000 +0000" channel="mjh-sky-hgtv">
-    <title>Bargain Block</title>
-    <sub-title>The Rustic Cozy Cabin</sub-title>
-    <desc>Keith and Evan transform a rundown house filled with auto parts and tires into a cozy cabin-inspired home.</desc>
-    <date>2023</date>
-    <category>Factual</category>
-    <orig-language>English</orig-language>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/6E82F74C-E13F-4D41-AFC1FFB9FF3A4CB2.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <url>https://www.threenow.co.nz/shows/bargain-block/S3069-118</url>
-    <country>United States</country>
-    <episode-num system="dd_progid">EP/1001901./SNZ11923002</episode-num>
-    <episode-num system="xmltv_ns">2.0.0</episode-num>
-    <episode-num system="themoviedb.org">series/124386</episode-num>
-    <episode-num system="original-air-date">2026-12-04 11:25:01</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>8.5/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/6E82F74C-E13F-4D41-AFC1FFB9FF3A4CB2.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="backdrop" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/CF0CE26F-60CE-4FE6-8F2D643F27D30B44.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/A9058137-77D4-4883-ACD030045B317AA6.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-  </programme>
-  <programme start="20261212123000 +0000" stop="20261212125500 +0000" channel="mjh-sky-hgtv">
-    <title>Tropic Like It's Hot</title>
-    <sub-title>Tight Quarters to Tropical</sub-title>
-    <desc>A couple who've been together since their teens take a bold leap to Roatan, Honduras, hoping to find their tropical paradise. The challenge? Agreeing on the perfect home.</desc>
-    <date>2026</date>
-    <category>Factual</category>
-    <orig-language>English</orig-language>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/F7BFD48F-AF23-4EFF-BCCF8339E5FF17E0.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <url>https://www.threenow.co.nz/shows/tropic-like-it's-hot/mac_sh_181949</url>
-    <country>United States</country>
-    <episode-num system="dd_progid">EP/1009615./SNZ11977776</episode-num>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="themoviedb.org">series/318917</episode-num>
-    <episode-num system="original-air-date">2026-12-04 11:25:01</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <rating system="NZ">
-      <value>PG-C</value>
-    </rating>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/F7BFD48F-AF23-4EFF-BCCF8339E5FF17E0.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="backdrop" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/8E91A53F-8992-43A4-92194016A1EEA336.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/E1A7FFC8-EB7D-4934-98750D8EDC9D1478.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-  </programme>
   <programme start="20261212125500 +0000" stop="20261212134500 +0000" channel="mjh-sky-hgtv">
     <title>Houses With History</title>
     <sub-title>The One With All the Shipwrecks</sub-title>
@@ -19060,6 +18993,11 @@
     <sub-title>Top Stories from CNN</sub-title>
     <category>News/Current Affairs</category>
   </programme>
+  <programme channel="mjh-sky-ptcn" start="20261214060000 +1300" stop="20261215055900 +1300">
+    <title>Top Stories from CNN</title>
+    <sub-title>Top Stories from CNN</sub-title>
+    <category>News/Current Affairs</category>
+  </programme>
   <programme channel="mjh-sky-ptms" start="20261213010100 +1300" stop="20261213030800 +1300">
     <title>Where'd You Go, Bernadette?</title>
     <sub-title>Where'd You Go, Bernadette?</sub-title>
@@ -19140,12 +19078,10 @@
     <sub-title>Cube</sub-title>
     <category>Movies</category>
   </programme>
-  <programme channel="mjh-sky-fast3" start="20261213005500 +1300" stop="20261213014000 +1300">
-    <title>Below Deck Vault</title>
-    <sub-title>Call Me By My Name</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/9F01152C-8903-494A-8D977EB01D2D3540.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S04E08</episode-num>
-    <category>Reality</category>
+  <programme channel="mjh-sky-ptms" start="20261214053300 +1300" stop="20261214073300 +1300">
+    <title>Dead Zone</title>
+    <sub-title>Dead Zone</sub-title>
+    <category>Movies</category>
   </programme>
   <programme channel="mjh-sky-fast3" start="20261213014000 +1300" stop="20261213022500 +1300">
     <title>Below Deck Down Under</title>
@@ -19393,10 +19329,13 @@
     <episode-num system="onscreen">S04E12</episode-num>
     <category>Reality</category>
   </programme>
-  <programme channel="mjh-sky-ptmb" start="20261213003500 +1300" stop="20261213013600 +1300">
-    <title>MythBusters</title>
-    <sub-title>MythBusters</sub-title>
-    <category>Technology</category>
+  <programme channel="mjh-sky-fast3" start="20261214051000 +1300" stop="20261214060000 +1300">
+    <title>Below Deck Vault Back Soon</title>
+    <sub-title>Below Deck Vault Back Soon</sub-title>
+  </programme>
+  <programme channel="mjh-sky-fast3" start="20261214060000 +1300" stop="20261214063500 +1300">
+    <title>Below Deck Vault Back Soon</title>
+    <sub-title>Below Deck Vault Back Soon</sub-title>
   </programme>
   <programme channel="mjh-sky-ptmb" start="20261213013600 +1300" stop="20261213023500 +1300">
     <title>MythBusters</title>
@@ -19543,12 +19482,10 @@
     <sub-title>MythBusters</sub-title>
     <category>Technology</category>
   </programme>
-  <programme channel="mjh-sky-fast4" start="20261213010500 +1300" stop="20261213015500 +1300">
-    <title>Southern Fried Homicide</title>
-    <sub-title>Who Shot the Sheriff?</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/DD533F65-D1D4-44DF-B297AEE2EE8FF5A4.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S02E04</episode-num>
-    <category>Crime</category>
+  <programme channel="mjh-sky-ptmb" start="20261214053600 +1300" stop="20261214062800 +1300">
+    <title>MythBusters</title>
+    <sub-title>MythBusters</sub-title>
+    <category>Technology</category>
   </programme>
   <programme channel="mjh-sky-fast4" start="20261213015500 +1300" stop="20261213024000 +1300">
     <title>People Magazine Investigates</title>
@@ -19863,12 +19800,9 @@
     <title>Warner Bros. TV True Crime Back Soon</title>
     <sub-title>Warner Bros. TV True Crime Back Soon</sub-title>
   </programme>
-  <programme channel="mjh-sky-fast5" start="20261213005500 +1300" stop="20261213014500 +1300">
-    <title>These Woods Are Haunted</title>
-    <sub-title>A Life or Death Situation</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/AA584E5D-BAF4-4F83-A614041849468488.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S03E06</episode-num>
-    <category>Supernatural</category>
+  <programme channel="mjh-sky-fast4" start="20261214060000 +1300" stop="20261214061000 +1300">
+    <title>Warner Bros. TV True Crime Back Soon</title>
+    <sub-title>Warner Bros. TV True Crime Back Soon</sub-title>
   </programme>
   <programme channel="mjh-sky-fast5" start="20261213014500 +1300" stop="20261213023000 +1300">
     <title>The Osbournes Want To Believe</title>
@@ -20113,26 +20047,9 @@
     <title>Warner Bros. TV Paranormal Back Soon</title>
     <sub-title>Warner Bros. TV Paranormal Back Soon</sub-title>
   </programme>
-  <programme channel="mjh-sky-fast1" start="20261213002500 +1300" stop="20261213011500 +1300">
-    <title>American Chopper</title>
-    <sub-title>The Apprentice Bike</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/4FA05A65-EAB5-431D-BF1C7FA3FF7CB131.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S08E08</episode-num>
-    <category>Motoring</category>
-  </programme>
-  <programme channel="mjh-sky-fast1" start="20261213011500 +1300" stop="20261213014000 +1300">
-    <title>Brake Room</title>
-    <sub-title>Erik Jones Vs Matt Dandria</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/1B1A7014-18DC-4280-8286B63D8121BB41.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <category>Factual</category>
-  </programme>
-  <programme channel="mjh-sky-fast1" start="20261213014000 +1300" stop="20261213020000 +1300">
-    <title>Brake Room</title>
-    <sub-title>Ryan Blaney Vs Matt Dandria</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/1B1A7014-18DC-4280-8286B63D8121BB41.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <category>Factual</category>
+  <programme channel="mjh-sky-fast5" start="20261214060000 +1300" stop="20261214062000 +1300">
+    <title>Warner Bros. TV Paranormal Back Soon</title>
+    <sub-title>Warner Bros. TV Paranormal Back Soon</sub-title>
   </programme>
   <programme channel="mjh-sky-fast1" start="20261213020000 +1300" stop="20261213034000 +1300">
     <title>Street Outlaws Vs The World</title>
@@ -20359,12 +20276,13 @@
     <episode-num system="onscreen">S10E04</episode-num>
     <category>Motoring</category>
   </programme>
-  <programme channel="mjh-sky-fast2" start="20261213010500 +1300" stop="20261213015500 +1300">
-    <title>Deadliest Catch</title>
-    <sub-title>Season 15 Ep 9</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/C5CF63FB-4F87-4B75-9C749AA4EBA0F57F.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S15E09</episode-num>
-    <category>Factual</category>
+  <programme channel="mjh-sky-fast1" start="20261214051000 +1300" stop="20261214060000 +1300">
+    <title>Warner Bros. TV Motorheads Back Soon</title>
+    <sub-title>Warner Bros. TV Motorheads Back Soon</sub-title>
+  </programme>
+  <programme channel="mjh-sky-fast1" start="20261214060000 +1300" stop="20261214064500 +1300">
+    <title>Warner Bros. TV Motorheads Back Soon</title>
+    <sub-title>Warner Bros. TV Motorheads Back Soon</sub-title>
   </programme>
   <programme channel="mjh-sky-fast2" start="20261213015500 +1300" stop="20261213033000 +1300">
     <title>Deadliest Catch</title>
@@ -20556,19 +20474,13 @@
     <episode-num system="onscreen">S15E13</episode-num>
     <category>Factual</category>
   </programme>
-  <programme channel="mjh-sky-fast6" start="20261213010500 +1300" stop="20261213012500 +1300">
-    <title>House Hunters</title>
-    <sub-title>Indecisive In Chicago</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/97304F77-0F01-473A-9219AF84EC795082.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S179E04</episode-num>
-    <category>Home/gardening</category>
+  <programme channel="mjh-sky-fast2" start="20261214051500 +1300" stop="20261214060000 +1300">
+    <title>Warner Bros. TV Deadliest Catch</title>
+    <sub-title>Warner Bros. TV Deadliest Catch</sub-title>
   </programme>
-  <programme channel="mjh-sky-fast6" start="20261213012500 +1300" stop="20261213015000 +1300">
-    <title>House Hunters</title>
-    <sub-title>Financially Free in Atlanta</sub-title>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/97304F77-0F01-473A-9219AF84EC795082.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <episode-num system="onscreen">S180E04</episode-num>
-    <category>Home/gardening</category>
+  <programme channel="mjh-sky-fast2" start="20261214060000 +1300" stop="20261214064500 +1300">
+    <title>Warner Bros. TV Deadliest Catch</title>
+    <sub-title>Warner Bros. TV Deadliest Catch</sub-title>
   </programme>
   <programme channel="mjh-sky-fast6" start="20261213015000 +1300" stop="20261213021500 +1300">
     <title>House Hunters International</title>
@@ -21060,6 +20972,21 @@
     <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/97304F77-0F01-473A-9219AF84EC795082.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
     <episode-num system="onscreen">S186E05</episode-num>
     <category>Home/gardening</category>
+  </programme>
+  <programme channel="mjh-sky-fast6" start="20261214052000 +1300" stop="20261214054500 +1300">
+    <title>House Hunters</title>
+    <sub-title>Should We Stay or Should We Go in Indiana</sub-title>
+    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/97304F77-0F01-473A-9219AF84EC795082.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
+    <episode-num system="onscreen">S187E05</episode-num>
+    <category>Home/gardening</category>
+  </programme>
+  <programme channel="mjh-sky-fast6" start="20261214054500 +1300" stop="20261214060000 +1300">
+    <title>Warner Bros. TV House Hunters</title>
+    <sub-title>Warner Bros. TV House Hunters</sub-title>
+  </programme>
+  <programme channel="mjh-sky-fast6" start="20261214060000 +1300" stop="20261214061000 +1300">
+    <title>Warner Bros. TV House Hunters</title>
+    <sub-title>Warner Bros. TV House Hunters</sub-title>
   </programme>
   <programme start="20261212110000 +0000" stop="20261212160000 +0000" channel="mjh-mood-1290">
     <title>After Dark</title>
@@ -26101,76 +26028,6 @@
     </star-rating>
     <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/2G2OOYHpY0vIzP9OMvlMTlbsUNa.jpg</image>
     <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/zCA407Wrwx7npyKb7Dxwdila9Rj.jpg</image>
-  </programme>
-  <programme start="20261212110000 +0000" stop="20261212121000 +0000" channel="mjh-tvnz-1">
-    <title>The Capture</title>
-    <sub-title>Toy Soldier</sub-title>
-    <desc>A dramatic new development makes DI Carey begin to doubt the truth about Shaun's crime. S1 E2</desc>
-    <date>2019</date>
-    <category>Drama</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/6keUrgntgKt299a39UJCDYldb8b.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/the-capture</url>
-    <country>United Kingdom</country>
-    <episode-num system="dd_progid">EP/1040215./10574539</episode-num>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="themoviedb.org">series/93166</episode-num>
-    <episode-num system="original-air-date">2026-12-05 11:53:55</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>dolby digital</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>16-L</value>
-    </rating>
-    <star-rating>
-      <value>7.6/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/6keUrgntgKt299a39UJCDYldb8b.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/5bQ4eGwQy0jTeMzk7XE1ES0xSb6.jpg</image>
-  </programme>
-  <programme start="20261212121000 +0000" stop="20261212130000 +0000" channel="mjh-tvnz-1">
-    <title>He Had It Coming</title>
-    <sub-title>In The Kay-Ge</sub-title>
-    <desc>As cracks begin to form in Elise and Barbara's friendship, Elise finds solace in a newfound bond with University Improv Theatre legend 'Kaye Blanchett'. S1 E5</desc>
-    <date>2025</date>
-    <category>Drama</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/oq1akzs1u3FYUjGM17uMW3Eta1M.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/he-had-it-coming</url>
-    <country>Australia</country>
-    <episode-num system="dd_progid">EP/1039701./10758411</episode-num>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="themoviedb.org">series/300003</episode-num>
-    <episode-num system="original-air-date">2026-12-05 11:53:55</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>dolby digital</stereo>
-    </audio>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>16-LC</value>
-    </rating>
-    <star-rating>
-      <value>6.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/oq1akzs1u3FYUjGM17uMW3Eta1M.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/5mazxHJ6iHCtRiJFqQ01mL2Rz5f.jpg</image>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212135000 +0000" channel="mjh-tvnz-1">
     <title>Chateau DIY</title>
@@ -36616,38 +36473,6 @@
     </star-rating>
     <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/uqgRy30nsHU1g6XCxp4pwATo8AE.jpg</image>
     <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/47xtctFmCYNGGQM7XVBNow9CjhB.jpg</image>
-  </programme>
-  <programme start="20261212102500 +0000" stop="20261212123000 +0000" channel="mjh-tvnz-2">
-    <title>Almost Christmas</title>
-    <desc>Walter invites his four dysfunctional children home for Christmas a year after their mother's death and hopes they can set aside their problems for a nice, traditional holiday. (2016)</desc>
-    <date>2016</date>
-    <category>Drama</category>
-    <category>Movie</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/1ryK5hfzd8j3eaQVBiRBVHvHLyp.jpg"/>
-    <episode-num system="dd_progid">EPmac_ptc1710044765.mac_ptc1710044765</episode-num>
-    <episode-num system="themoviedb.org">movie/340402</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>dolby digital</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>PG-L</value>
-    </rating>
-    <star-rating>
-      <value>6.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/1ryK5hfzd8j3eaQVBiRBVHvHLyp.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/dXbV1QF2nrmrs0TLOQnNPydhwPj.jpg</image>
   </programme>
   <programme start="20261212123000 +0000" stop="20261212142000 +0000" channel="mjh-tvnz-2">
     <title>Poetic Justice</title>
@@ -124459,66 +124284,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     <team>Melbourne City</team>
     <team>Auckland FC</team>
   </programme>
-  <programme start="20261212113000 +0000" stop="20261212121500 +0000" channel="mjh-rush-nz">
-    <title>Gator Boys</title>
-    <sub-title>Jimmy Do-Riffle</sub-title>
-    <desc>The Gator Boys do their best to tackle a high number of nuisance gators, Ashley thinks everybody is squeezing her out so Kayla can take her job, and Paul takes Kayla out to hand-catch...</desc>
-    <date>2012</date>
-    <category>Factual</category>
-    <orig-language>English</orig-language>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/F8AAFA13-C643-4E2B-832578CDA11C5DB3.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <url>https://www.threenow.co.nz/shows/gator-boys/mac_sh_1199</url>
-    <country>United States</country>
-    <episode-num system="dd_progid">EP5713.mac_11963407</episode-num>
-    <episode-num system="xmltv_ns">1.13.0</episode-num>
-    <episode-num system="themoviedb.org">series/64858</episode-num>
-    <episode-num system="original-air-date">2026-09-26 06:30:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <rating system="NZ">
-      <value>PG-L</value>
-    </rating>
-    <star-rating>
-      <value>8.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/F8AAFA13-C643-4E2B-832578CDA11C5DB3.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="backdrop" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/9D868D77-383C-4F7A-B8795A42441AE506.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/6C39E6DB-8467-4CB8-BFA8BD069C7C6835.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-  </programme>
-  <programme start="20261212121500 +0000" stop="20261212130000 +0000" channel="mjh-rush-nz">
-    <title>Gold Rush: Mine Rescue With...</title>
-    <sub-title>Nature's ATM</sub-title>
-    <desc>In Montana's gold-rich mountains, Freddy and Juan tackle a 50-year-old wash plant as a mining family races to turn a struggling mine into a profitable operation.</desc>
-    <category>Factual</category>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/6AFD8F7E-5DCD-480E-B5F1962EC802A653.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <url>https://www.threenow.co.nz/shows/gold-rush-mine-rescue-with-freddy-&amp;-juan/1727127197641</url>
-    <episode-num system="dd_progid">EP90030825.mac_11969897</episode-num>
-    <episode-num system="xmltv_ns">2.3.0</episode-num>
-    <episode-num system="original-air-date">2026-12-12 06:30:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <rating system="NZ">
-      <value>PG-LC</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/6AFD8F7E-5DCD-480E-B5F1962EC802A653.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="backdrop" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/B762B6D8-C0DC-4026-A1248CB61ACDBA13.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/06E75A87-87A4-48C9-8CA8A187FED15F55.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-  </programme>
   <programme start="20261212130000 +0000" stop="20261212143500 +0000" channel="mjh-rush-nz">
     <title>Bering Sea Gold</title>
     <sub-title>Out of Their Depths</sub-title>
@@ -156145,41 +155910,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     </subtitle>
     <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/infomercials_tvnz1plus1.jpg</image>
   </programme>
-  <programme start="20261212102000 +0000" stop="20261212130000 +0000" channel="mjh-tvnz-duke-plus1">
-    <title>CSI: Crime Scene Investigation</title>
-    <sub-title>Revenge Is Best Served Cold</sub-title>
-    <desc>Grissom investigates the sudden death of a top poker player who suffered a violent convulsion in the middle of a game. S3 E1</desc>
-    <date>2000</date>
-    <category>Drama</category>
-    <orig-language>English</orig-language>
-    <icon src="https://image.tmdb.org/t/p/original/i5hmoRjHNWady4AtAGICTUXknKH.jpg"/>
-    <url>https://www.tvnz.co.nz/tvseries/csi-crime-scene-investigation</url>
-    <country>United States</country>
-    <episode-num system="dd_progid">EP/1039259./10647765</episode-num>
-    <episode-num system="xmltv_ns">2.0.0</episode-num>
-    <episode-num system="themoviedb.org">series/1431</episode-num>
-    <episode-num system="original-air-date">2026-12-04 11:25:01</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>16-VC</value>
-    </rating>
-    <star-rating>
-      <value>7.6/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/i5hmoRjHNWady4AtAGICTUXknKH.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://image.tmdb.org/t/p/original/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg</image>
-  </programme>
   <programme start="20261212130000 +0000" stop="20261212180000 +0000" channel="mjh-tvnz-duke-plus1">
     <title>Duke - Back In The Future</title>
     <desc>We'll catch you later on DUKE.</desc>
@@ -172795,39 +172525,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/ED988DE3-E48D-499E-93E865B4991E2650.jpg</image>
     <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/8CE0C63A-A497-4C1F-8D46C6961094A477.jpg</image>
   </programme>
-  <programme start="20261212113000 +0000" stop="20261212123500 +0000" channel="mjh-bravo-plus1">
-    <title>House of Villains</title>
-    <sub-title>Episode 8</sub-title>
-    <desc>The Hit List villains rely on a little help from their friends with some faulty plumbing, and a season two favourite returns.</desc>
-    <date>2023</date>
-    <category>Reality</category>
-    <orig-language>English</orig-language>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/B696E130-3C87-4A8A-965416BD0E551076.jpg"/>
-    <url>https://www.threenow.co.nz/shows/house-of-villains/mac_sh_180858</url>
-    <country>United States</country>
-    <episode-num system="dd_progid">EP/1006615./SNZ11961598</episode-num>
-    <episode-num system="xmltv_ns">2.7.0</episode-num>
-    <episode-num system="themoviedb.org">series/233815</episode-num>
-    <episode-num system="original-air-date">2026-12-04 11:25:01</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <rating system="NZ">
-      <value>16-L</value>
-    </rating>
-    <star-rating>
-      <value>6.1/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/B696E130-3C87-4A8A-965416BD0E551076.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/37D49095-21C1-4037-8B9E51436024BD5C.jpg</image>
-    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/88802368-432D-4D70-84CB1A924E5D4DAC.jpg</image>
-  </programme>
   <programme start="20261212123500 +0000" stop="20261212170000 +0000" channel="mjh-bravo-plus1">
     <title>Infomercials</title>
     <desc>Infomercials</desc>
@@ -180430,74 +180127,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/EEC4D29A-B6CD-427D-952FB8779F840493.jpg</image>
     <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/66E740A6-6CF1-4DEF-949D07564EAD76E1.jpg</image>
     <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/8DA12C29-B819-4CCC-9A0B39D94AFEB905.jpg</image>
-  </programme>
-  <programme start="20261212115000 +0000" stop="20261212121500 +0000" channel="mjh-eden">
-    <title>The Pioneer Woman</title>
-    <sub-title>Dreaming Of Italy</sub-title>
-    <desc>Enjoy a little dolce vita as Ree Drummond serves up creamy shrimp pasta, golden fried eggplant and a vibrant pea and burrata salad, followed by a decadent olive oil caramel sundae. S39 Ep6</desc>
-    <date>2011</date>
-    <category>Factual</category>
-    <orig-language>English</orig-language>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/7A26B66A-4058-4577-8D38166874FA5857.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <url>https://www.threenow.co.nz/shows/the-pioneer-woman/mac_sh_88326</url>
-    <country>United States</country>
-    <episode-num system="dd_progid">EPmac_sh_88326.mac_11971195</episode-num>
-    <episode-num system="xmltv_ns">38.5.0</episode-num>
-    <episode-num system="themoviedb.org">series/58236</episode-num>
-    <episode-num system="original-air-date">2026-12-12 03:30:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <rating system="NZ">
-      <value>PG</value>
-    </rating>
-    <star-rating>
-      <value>4.2/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/7A26B66A-4058-4577-8D38166874FA5857.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="backdrop" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/C4BA7413-5D62-4412-B9486734777620D2.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/9C3A4DBF-EB55-4F8F-BBC94B5FEE4C2052.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-  </programme>
-  <programme start="20261212121500 +0000" stop="20261212124000 +0000" channel="mjh-eden">
-    <title>The Pioneer Woman</title>
-    <sub-title>Count On Chicken</sub-title>
-    <desc>From creamy Marry Me Chicken with brown butter mash to chicken avocado pizza and crispy nuggets, Ree shares time-saving favourites, including a shortcut slow cooker chicken and ravioli...</desc>
-    <date>2011</date>
-    <category>Factual</category>
-    <orig-language>English</orig-language>
-    <icon src="https://mac-images.digital.skyone.co.nz/v3/479214/DAM/7A26B66A-4058-4577-8D38166874FA5857.jpg?width=[width]&amp;height=[height]&amp;crop=auto"/>
-    <url>https://www.threenow.co.nz/shows/the-pioneer-woman/mac_sh_88326</url>
-    <country>United States</country>
-    <episode-num system="dd_progid">EPmac_sh_88326.mac_11971196</episode-num>
-    <episode-num system="xmltv_ns">38.6.0</episode-num>
-    <episode-num system="themoviedb.org">series/58236</episode-num>
-    <episode-num system="original-air-date">2026-12-12 04:00:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <rating system="NZ">
-      <value>PG</value>
-    </rating>
-    <star-rating>
-      <value>4.2/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/7A26B66A-4058-4577-8D38166874FA5857.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="backdrop" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/C4BA7413-5D62-4412-B9486734777620D2.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
-    <image type="still" size="3" orient="L">https://mac-images.digital.skyone.co.nz/v3/479214/DAM/7823F3C3-B7E9-4A7C-844760F3A80818E5.jpg?width=[width]&amp;height=[height]&amp;crop=auto</image>
   </programme>
   <programme start="20261212124000 +0000" stop="20261212133000 +0000" channel="mjh-eden">
     <title>Kindred Spirits</title>
@@ -196072,36 +195701,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/AEF00337-0CC8-4D3B-9E729A313CC9CE08.jpg</image>
     <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/7A4038B8-C70B-4799-8CB96F7CAF9E9127.jpg</image>
   </programme>
-  <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="mjh-al-jazeera">
-    <title>Al Jazeera World</title>
-    <desc>A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
-    <date>2026</date>
-    <category>News</category>
-    <orig-language>English</orig-language>
-    <icon src="https://img-store-prod.switch.tv/images/006398e1-66b1-4924-a342-8357a24ee320/Al%2520Jazeera%2520World%2520-%2520VSC.jpg"/>
-    <country>Qatar</country>
-    <episode-num system="dd_progid">EP/18902631./59560141</episode-num>
-    <episode-num system="xmltv_ns">12.425.0</episode-num>
-    <episode-num system="themoviedb.org">series/205446</episode-num>
-    <episode-num system="original-air-date">2026-12-01 11:23:14</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <star-rating>
-      <value>0.0/10</value>
-    </star-rating>
-    <image type="poster" size="3" orient="P">https://img-store-prod.switch.tv/images/006398e1-66b1-4924-a342-8357a24ee320/Al%2520Jazeera%2520World%2520-%2520VSC.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/2bae0d95-badc-47d5-850d-ec081eb24d98/ALJAZEERAWORLDTITLE_30_1682710968229_0.jpg</image>
-    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/4FBD6CB8-C431-4CEF-8F6187B923A4E106.jpg</image>
-  </programme>
   <programme start="20261212130000 +0000" stop="20261212140000 +0000" channel="mjh-al-jazeera">
     <title>Newshour</title>
     <desc>Latest news and in-depth analysis from around the world.</desc>
@@ -209073,37 +208672,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
       <value>G</value>
     </rating>
     <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/a-changing-world_aljazeera.jpg</image>
-  </programme>
-  <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="mjh-trackside-1">
-    <title>Trackside 1 LIVE - AUS/INTL</title>
-    <desc>Live Racing from Australia. Bet online or instore with TAB and Betcha.</desc>
-    <category>Sport</category>
-    <category>Racing</category>
-    <category>Sports</category>
-    <language>English</language>
-    <icon src="https://images.nzxmltv.com/posters/trackside-1-live-ausintl_trackside1.jpg"/>
-    <country>New Zealand</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc242476106.mac_ptc727745153</episode-num>
-    <episode-num system="original-air-date">2026-08-30 05:32:09</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <live/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/trackside-1-live-ausintl_trackside1.jpg</image>
-    <sport>Racing</sport>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212140000 +0000" channel="mjh-trackside-1">
     <title>Trackside 1 LIVE - AUS/INTL</title>
@@ -225554,61 +225122,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/780246EF-D6F7-4C52-9D79EB726F4AD0BA.jpg</image>
     <sport>Racing</sport>
   </programme>
-  <programme start="20261212110000 +0000" stop="20261212121500 +0000" channel="mjh-trackside-2">
-    <title>Trackside 2 LIVE - AUS</title>
-    <desc>Live Racing coverage from Australia. Bet online or instore with TAB and Betcha.</desc>
-    <category>Sport</category>
-    <category>Racing</category>
-    <category>Sports</category>
-    <language>English</language>
-    <icon src="https://images.nzxmltv.com/posters/trackside-2-live-aus_trackside2.jpg"/>
-    <country>Australia</country>
-    <episode-num system="dd_progid">EPmac_sh_ptc311537192.mac_ptc1541552042</episode-num>
-    <episode-num system="original-air-date">2026-08-30 05:32:09</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <live/>
-    <subtitle type="teletext">
-      <language>English (NZ)</language>
-    </subtitle>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/trackside-2-live-aus_trackside2.jpg</image>
-    <sport>Racing</sport>
-  </programme>
-  <programme start="20261212121500 +0000" stop="20261212130000 +0000" channel="mjh-trackside-2">
-    <title>Racing To Win</title>
-    <desc>The Racing To Win Team preview tonight's Hong Kong meeting.</desc>
-    <language>English</language>
-    <icon src="https://images.ctfassets.net/hpbgstslvbip/2NHlgPihMPgl49QcR2GWkQ/a1db0c8db1bafff9493989d70534f659/RACING_TO_WIN_LOGO_1080_x_1920.png"/>
-    <url>https://www.trackside.co.nz/shows/racing-to-win</url>
-    <episode-num system="dd_progid">EP/AUS002./TAU002</episode-num>
-    <episode-num system="original-air-date">2026-12-11 23:15:00</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <new/>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://images.ctfassets.net/hpbgstslvbip/2NHlgPihMPgl49QcR2GWkQ/a1db0c8db1bafff9493989d70534f659/RACING_TO_WIN_LOGO_1080_x_1920.png</image>
-    <image type="backdrop" size="3" orient="L">https://images.ctfassets.net/hpbgstslvbip/4XzFxTCGZNxXXbtTxIR7Rr/4a28a00498b2eb982d967baba9e67ebf/Racing_To_Win_1920_x_1080.png</image>
-  </programme>
   <programme start="20261212130000 +0000" stop="20261212134500 +0000" channel="mjh-trackside-2">
     <title>Racing Replay Oamaru</title>
     <desc>Replay from Thursday's Cambridge harness meeting - 17th December.</desc>
@@ -237662,32 +237175,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     <new/>
     <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/racing-replay-australia_trackside2.jpg</image>
     <sport>Racing</sport>
-  </programme>
-  <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="mjh-shine-tv">
-    <title>Life FM Presents</title>
-    <desc>Life FM brings you the best current Christian music videos with a bit of banter, fun, games and faith from the Life FM studio.</desc>
-    <date>2026</date>
-    <category>Entertainment</category>
-    <icon src="https://img-store-prod.switch.tv/images/57e28e15-9c87-49e3-8788-929e558dc395/LifeFMPR2025.jpg"/>
-    <url>Music and Radio</url>
-    <episode-num system="dd_progid">EP/A0037395./A0037436</episode-num>
-    <episode-num system="xmltv_ns">2025.40.0</episode-num>
-    <episode-num system="original-air-date">2026-12-03 11:23:50</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <previously-shown/>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/57e28e15-9c87-49e3-8788-929e558dc395/LifeFMPR2025.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/57e28e15-9c87-49e3-8788-929e558dc395/LifeFMPR2025.jpg</image>
-    <image type="still" size="3" orient="L">https://img-store-prod.switch.tv/images/7de92e7b-8888-4d61-baa1-80ad92806cde/LifeFM2026.jpg</image>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="mjh-shine-tv">
     <title>Answers with Bayless Conley</title>
@@ -256642,50 +256129,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     <image type="poster" size="3" orient="L">https://img-store-prod.switch.tv/images/177495a7-c7ac-4cc9-8b42-c2efc48ce18b/ChurchUnlimited2025.jpg</image>
     <image type="backdrop" size="3" orient="L">https://img-store-prod.switch.tv/images/177495a7-c7ac-4cc9-8b42-c2efc48ce18b/ChurchUnlimited2025.jpg</image>
   </programme>
-  <programme start="20261212110000 +0000" stop="20261212123000 +0000" channel="mjh-firstlight">
-    <title>America and the End</title>
-    <desc>This series focuses on American history and how it relates to current events and Bible prophecies. S1E3</desc>
-    <category>Other</category>
-    <icon src="https://images.nzxmltv.com/posters/america-and-the-end_firstlight.jpg"/>
-    <url>http://www.firstlight.org.nz</url>
-    <episode-num system="dd_progid">EP/TED./TED_AATE_03</episode-num>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="original-air-date">2026-12-05 11:53:55</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/america-and-the-end_firstlight.jpg</image>
-  </programme>
-  <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="mjh-firstlight">
-    <title>Creation Scapes</title>
-    <desc>A journey through Gods creation with music videos that mix scenic views with hymns of praise. S1E315</desc>
-    <category>Other</category>
-    <icon src="https://images.nzxmltv.com/posters/creation-scapes_firstlight.jpg"/>
-    <url>http://www.firstlight.org.nz</url>
-    <episode-num system="dd_progid">EP/CS./CS_315</episode-num>
-    <episode-num system="xmltv_ns">0.314.0</episode-num>
-    <episode-num system="original-air-date">2026-07-18 02:43:14</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/creation-scapes_firstlight.jpg</image>
-  </programme>
   <programme start="20261212130000 +0000" stop="20261212140000 +0000" channel="mjh-firstlight">
     <title>Autumn Leaves</title>
     <desc>Joshua White highlights Christ's self-sacrificial love, challenging believers to demonstrate unselfishness through active mission and service to others. S1E11</desc>
@@ -265143,48 +264586,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
       <value>0.0/10</value>
     </star-rating>
     <image type="poster" size="3" orient="P">https://image.tmdb.org/t/p/original/57pk4PY2hJZWw6T5AjZFu0oZylo.jpg</image>
-  </programme>
-  <programme start="20261212120500 +0000" stop="20261212123500 +0000" channel="mjh-hope-channel">
-    <title>InVerse</title>
-    <desc>From Noah to the last days, God sends prophets to reveal His plans, warn of judgment, and call people to repentance, hope, and salvation.</desc>
-    <category>Religion</category>
-    <icon src="https://images.nzxmltv.com/posters/inverse_hopechannel.jpg"/>
-    <url>https://www.hopechannel.nz/</url>
-    <episode-num system="dd_progid">EP/INVERSE./INVERSEx26411</episode-num>
-    <episode-num system="original-air-date">2026-11-30 11:22:09</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/inverse_hopechannel.jpg</image>
-  </programme>
-  <programme start="20261212123500 +0000" stop="20261212130500 +0000" channel="mjh-hope-channel">
-    <title>Help in Daily Living</title>
-    <desc>Young people share music and personal accounts of how the Gospel has been made real in their own lives. Today they consider how to develop a strong character.</desc>
-    <category>Serious / Classical Music</category>
-    <icon src="https://images.nzxmltv.com/posters/help-in-daily-living_hopechannel.jpg"/>
-    <url>https://www.hopechannel.nz/</url>
-    <episode-num system="dd_progid">EP/HIDL01./HIDL01x10</episode-num>
-    <episode-num system="original-air-date">2026-11-29 11:21:48</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/help-in-daily-living_hopechannel.jpg</image>
   </programme>
   <programme start="20261212130500 +0000" stop="20261212133000 +0000" channel="mjh-hope-channel">
     <title>Frequently Asked Questions</title>
@@ -276040,26 +275441,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     </rating>
     <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/artvox_parliamenttv.jpg</image>
   </programme>
-  <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="mjh-wairarapa-tv">
-    <title>Biographics</title>
-    <desc>Long form biographics of famous people</desc>
-    <category>Education, Science</category>
-    <icon src="https://images.nzxmltv.com/posters/biographics_wairarapatv.jpg"/>
-    <url>http://www.np.co.nz/epg.asp?p=Biographics</url>
-    <episode-num system="original-air-date">2026-12-05 11:53:55</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>SDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/biographics_wairarapatv.jpg</image>
-  </programme>
   <programme start="20261212130000 +0000" stop="20261212140000 +0000" channel="mjh-wairarapa-tv">
     <title>Wairarapa Stuff</title>
     <desc>Different Stuff from all around the Wairarapa</desc>
@@ -281280,51 +280661,6 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
     </rating>
     <image type="poster" size="3" orient="P">https://images.nzxmltv.com/posters/juice-tv_ch200.jpg</image>
   </programme>
-  <programme start="20261212115545 +0000" stop="20261212122115 +0000" channel="mjh-redbull-tv">
-    <title>ACTION: ABC of… Climbing</title>
-    <desc>Join Sasha DiGiulian as she takes you on an expedition around the globe with some of the world's top climbers.</desc>
-    <icon src="https://img.liiift.io/v1/DAM/FONGHPHDM9HCRW5IYNSE.png/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/SI201709200202_Portrait_Art%20Work.jpg"/>
-    <episode-num system="original-air-date">2026-11-16 17:54:42</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FONGHPHDM9HCRW5IYNSE.png/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/SI201709200202_Portrait_Art%20Work.jpg</image>
-  </programme>
-  <programme start="20261212122115 +0000" stop="20261212123547 +0000" channel="mjh-redbull-tv">
-    <title>CLIMBGING: No Days Off – With Sasha DiGiulian</title>
-    <desc>Sasha DiGiulian creates new routes in a Grecian area not typically travelled to by the climbing community.</desc>
-    <icon src="https://img.liiift.io/v1/DAM/FO4L5NEGFXBI8EPD56N8.jpeg/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/EA_no-days-off-cover-art-sasha-digiulian-climbing.jpeg"/>
-    <episode-num system="original-air-date">2026-11-23 06:25:30</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FO4L5NEGFXBI8EPD56N8.jpeg/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/EA_no-days-off-cover-art-sasha-digiulian-climbing.jpeg</image>
-  </programme>
-  <programme start="20261212123547 +0000" stop="20261212125826 +0000" channel="mjh-redbull-tv">
-    <title>CLIMBING: Reel Rock – Pure Thrills and Defying Limits</title>
-    <desc>The first American in 20 years to win the Climbing World Cup, now needs to defend her her title.</desc>
-    <icon src="https://img.liiift.io/v1/DAM/FOY9WKE2UYRUEFQLQ459.jpeg/a:p/im/MI202311240373_Artwork_2_3_SI202608210155.jpeg"/>
-    <episode-num system="original-air-date">2026-11-23 06:40:01</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FOY9WKE2UYRUEFQLQ459.jpeg/a:p/im/MI202311240373_Artwork_2_3_SI202608210155.jpeg</image>
-  </programme>
   <programme start="20261212125826 +0000" stop="20261212132245 +0000" channel="mjh-redbull-tv">
     <title>CLIMBING: Reel Rock – Pure Thrills and Defying Limits</title>
     <desc>Climbing stars Babsi and Jacopo face their biggest test: free climbing Pakistan’s Nameless Tower.</desc>
@@ -281954,5 +281290,50 @@ Hinekura returns to her ancestral homeland of Bali to learnthe beauty and discip
       <stereo>stereo</stereo>
     </audio>
     <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FONGHPHDM9HCRW5IYNSE.png/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/SI201709200202_Portrait_Art%20Work.jpg</image>
+  </programme>
+  <programme start="20261213092259 +0000" stop="20261213093731 +0000" channel="mjh-redbull-tv">
+    <title>CLIMBGING: No Days Off – With Sasha DiGiulian</title>
+    <desc>Sasha DiGiulian creates new routes in a Grecian area not typically travelled to by the climbing community.</desc>
+    <icon src="https://img.liiift.io/v1/DAM/FO4L5NEGFXBI8EPD56N8.jpeg/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/EA_no-days-off-cover-art-sasha-digiulian-climbing.jpeg"/>
+    <episode-num system="original-air-date">2026-11-23 06:25:30</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FO4L5NEGFXBI8EPD56N8.jpeg/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/EA_no-days-off-cover-art-sasha-digiulian-climbing.jpeg</image>
+  </programme>
+  <programme start="20261213093731 +0000" stop="20261213100010 +0000" channel="mjh-redbull-tv">
+    <title>CLIMBING: Reel Rock – Pure Thrills and Defying Limits</title>
+    <desc>The first American in 20 years to win the Climbing World Cup, now needs to defend her her title.</desc>
+    <icon src="https://img.liiift.io/v1/DAM/FOY9WKE2UYRUEFQLQ459.jpeg/a:p/im/MI202311240373_Artwork_2_3_SI202608210155.jpeg"/>
+    <episode-num system="original-air-date">2026-11-23 06:40:01</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FOY9WKE2UYRUEFQLQ459.jpeg/a:p/im/MI202311240373_Artwork_2_3_SI202608210155.jpeg</image>
+  </programme>
+  <programme start="20261213100010 +0000" stop="20261213102429 +0000" channel="mjh-redbull-tv">
+    <title>CLIMBING: Reel Rock – Pure Thrills and Defying Limits</title>
+    <desc>Climbing stars Babsi and Jacopo face their biggest test: free climbing Pakistan’s Nameless Tower.</desc>
+    <icon src="https://img.liiift.io/v1/DAM/FOIX78MCPPKGGEXH7NSG.jpeg/a:p/im/MI202211174108_Artwork_2_3_SI202608210144.jpeg"/>
+    <episode-num system="original-air-date">2026-11-23 07:02:41</episode-num>
+    <video>
+      <present>yes</present>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FOIX78MCPPKGGEXH7NSG.jpeg/a:p/im/MI202211174108_Artwork_2_3_SI202608210144.jpeg</image>
   </programme>
 </tv>
