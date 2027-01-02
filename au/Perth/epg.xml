@@ -273,10 +273,6 @@
     <display-name>Bondi Rescue</display-name>
     <icon src="https://i.mjh.nz/.images/auto-cas41-fast-a6b151.png"/>
   </channel>
-  <channel id="mjh-wnbl-202627-fast">
-    <display-name>WNBL 2026/27</display-name>
-    <icon src="https://imageresizer.static9.net.au/SBz7DKoMTTXJvmj-XGrjU093es0=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F800206%2Fwnbl_squircle.png"/>
-  </channel>
   <channel id="mjh-seinfeld-fast">
     <display-name>Seinfeld</display-name>
     <icon src="https://imageresizer.static9.net.au/yKlUxIHgYC5cpCmL1DYpRCQ6w4o=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F04%2F585342%2Fgroup-61657.png"/>
@@ -332,6 +328,10 @@
   <channel id="mjh-60-minutes-australia-fast">
     <display-name>60 Minutes Australia</display-name>
     <icon src="https://imageresizer.static9.net.au/kufGcZyXI7lNm32WrMV86xPNAnk=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F04%2F585173%2Fsquircle_60mins.png"/>
+  </channel>
+  <channel id="mjh-wnbl-202627-fast">
+    <display-name>WNBL 2026/27</display-name>
+    <icon src="https://imageresizer.static9.net.au/SBz7DKoMTTXJvmj-XGrjU093es0=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F800206%2Fwnbl_squircle.png"/>
   </channel>
   <channel id="mjh-10-christmasmovies">
     <display-name>Christmas Movies</display-name>
@@ -703,19 +703,6 @@
     <display-name>DW English</display-name>
     <icon src="https://www.dw.com/images/icons/favicon-540x540.png"/>
   </channel>
-  <programme start="20270102110030 +0000" stop="20270102113335 +0000" channel="mjh-seven-per">
-    <title>Border Patrol</title>
-    <sub-title>Episode 2</sub-title>
-    <desc>Immigration talks with a tourist who's here to see the Queens of Queenstown. Customs uncover a mountain of tobacco concealed in a passenger's suitcase and Biosecurity inspects a very hairy souvenir.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/54afe27337ce6b6a7ace/image"/>
-    <episode-num system="SxxExx">S14E02</episode-num>
-    <episode-num system="xmltv_ns">13.1.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20270102113335 +0000" stop="20270102141205 +0000" channel="mjh-seven-per">
     <title>Jaws</title>
     <desc>When a massive killer shark unleashes chaos on a beach community off Long Island, it's up to the local police chief, a marine biologist, and an old seafarer to hunt the beast down.</desc>
@@ -2494,19 +2481,6 @@
     <episode-num system="SxxExx">S27E02</episode-num>
     <episode-num system="xmltv_ns">26.1.</episode-num>
     <episode-num system="original-air-date">2027-01-08</episode-num>
-  </programme>
-  <programme start="20270102102930 +0000" stop="20270102113100 +0000" channel="mjh-7two-per">
-    <title>Bondi Vet</title>
-    <sub-title>Episode 2</sub-title>
-    <desc>Dr. Danni's dog suffers a seizure, and a chicken is found loose in Bondi.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3e455e3b60976bcfb65c/image"/>
-    <episode-num system="SxxExx">S10E02</episode-num>
-    <episode-num system="xmltv_ns">9.1.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
   </programme>
   <programme start="20270102113100 +0000" stop="20270102123150 +0000" channel="mjh-7two-per">
     <title>The Yorkshire Vet</title>
@@ -5039,16 +5013,6 @@
     <episode-num system="xmltv_ns">25.14.</episode-num>
     <episode-num system="original-air-date">2027-01-08</episode-num>
   </programme>
-  <programme start="20270102103315 +0000" stop="20270102113150 +0000" channel="mjh-7mate-per">
-    <title>Pawn Stars: Best Of</title>
-    <sub-title>A Surreally Good Deal</sub-title>
-    <desc>Rick makes a surreally good deal for a painting supposedly created by artist Rene Magritte. But in order to have the apple of his eye authenticated, he and Chum must head to Belgium. Will this be the biggest pay day in Pawn Stars history?</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/9da01098308e188bbeea/image"/>
-    <episode-num system="SxxExx">S24E30</episode-num>
-    <episode-num system="xmltv_ns">23.29.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-  </programme>
   <programme start="20270102113150 +0000" stop="20270102141120 +0000" channel="mjh-7mate-per">
     <title>Spider-Man 2</title>
     <desc>Peter Parker is beset with troubles in his failing personal life as he battles a brilliant scientist named Doctor Otto Octavius.</desc>
@@ -7166,15 +7130,6 @@
     <episode-num system="SxxExx">S12E04</episode-num>
     <episode-num system="xmltv_ns">11.3.</episode-num>
     <episode-num system="original-air-date">2027-01-08</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102091945 +0000" stop="20270102113245 +0000" channel="mjh-7flix-per">
-    <title>Sing 2</title>
-    <desc>Buster Moon and his friends must persuade reclusive rock star Clay Calloway to join them for the opening of a new show.</desc>
-    <category>Kids &amp; Family</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/286d32d846e9493f7552/image"/>
     <rating>
       <value>PG</value>
     </rating>
@@ -9468,16 +9423,6 @@
     <rating>
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20270102110000 +0000" stop="20270102113100 +0000" channel="mjh-channel-9-wa">
-    <title>A Current Affair</title>
-    <sub-title>Saturday 2 January 2027</sub-title>
-    <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e829fcd77d3431b44def/image"/>
-    <episode-num system="SxxExx">S2027E01</episode-num>
-    <episode-num system="xmltv_ns">2026.0.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
   </programme>
   <programme start="20270102113100 +0000" stop="20270102143600 +0000" channel="mjh-channel-9-wa">
     <title>Harry Potter and the Half-Blood Prince</title>
@@ -12858,32 +12803,6 @@
     <episode-num system="xmltv_ns">2026.8.</episode-num>
     <episode-num system="original-air-date">2027-01-08</episode-num>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102112800 +0000" channel="mjh-go-wa">
-    <title>The Big Bang Theory</title>
-    <sub-title>The Monster Isolation</sub-title>
-    <desc>Koothrappali is put out when his date walks out in the middle of their evening, so he vows that he will forever stay put in his apartment. Meanwhile, Sheldon is quite impressed when he witnesses Penny's acting skills firsthand.</desc>
-    <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3e88f892dcb487e757da/image"/>
-    <episode-num system="SxxExx">S06E17</episode-num>
-    <episode-num system="xmltv_ns">5.16.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102112800 +0000" stop="20270102120000 +0000" channel="mjh-go-wa">
-    <title>Seinfeld</title>
-    <sub-title>The Bizarro Jerry</sub-title>
-    <desc>Elaine meets three friends who are the exact opposite of Jerry, George and Kramer. Then, George uses Susan's death to attract women.</desc>
-    <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/ae710c8c81974b836a4f/image"/>
-    <episode-num system="SxxExx">S08E03</episode-num>
-    <episode-num system="xmltv_ns">7.2.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="mjh-go-wa">
     <title>Seinfeld</title>
     <sub-title>The Little Kicks</sub-title>
@@ -14922,19 +14841,6 @@ down.</desc>
     <episode-num system="original-air-date">2027-01-09</episode-num>
     <rating>
       <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102110100 +0000" stop="20270102113100 +0000" channel="mjh-life-wa">
-    <title>Beachfront Bargain Hunt</title>
-    <sub-title>Moving to the Mountains of Shelter Cove, California</sub-title>
-    <desc>Utah natives, Mark and Lori, decide to make a move from Salt Lake City to the mountainous coast of Shelter Cove, Calif., after watching their son fall in love with the beach lifestyle while on a family vacation.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/d48da1e33d9f215e08be/image"/>
-    <episode-num system="SxxExx">S23E02</episode-num>
-    <episode-num system="xmltv_ns">22.1.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>G</value>
     </rating>
   </programme>
   <programme start="20270102113100 +0000" stop="20270102123000 +0000" channel="mjh-life-wa">
@@ -17706,19 +17612,6 @@ down.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20270102103100 +0000" stop="20270102113100 +0000" channel="mjh-rush-wa">
-    <title>Wheeler Dealers</title>
-    <sub-title>DeSoto Firedome</sub-title>
-    <desc>After purchasing a badly modified Desoto Firedome Mike and Edd set about addressing the damage to give this stunning cruiser back some class.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/d644a14e20362b476f8e/image"/>
-    <episode-num system="SxxExx">S12E08</episode-num>
-    <episode-num system="xmltv_ns">11.7.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20270102113100 +0000" stop="20270102123400 +0000" channel="mjh-rush-wa">
     <title>Gold Rush</title>
     <sub-title>Moneyball</sub-title>
@@ -20371,16 +20264,6 @@ down.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="mjh-abc-wa">
-    <title>ABC News WA</title>
-    <sub-title>Saturday 2 January 2027</sub-title>
-    <desc>News from where we live. ABC News WA brings you the day's top stories, exclusive investigations and original reporting on issues that matter to West Australians. Presented by Tabarak Al Jrood.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/d0e244890023c0c4108c/image"/>
-    <episode-num system="SxxExx">S2027E02</episode-num>
-    <episode-num system="xmltv_ns">2026.1.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-  </programme>
   <programme start="20270102113000 +0000" stop="20270102121500 +0000" channel="mjh-abc-wa">
     <title>Molly Meldrum: Thanks for the Music</title>
     <desc>No one loved music more or hid it less. Zan Rowe hosts a loving tribute to Ian "Molly" Meldrum: Countdown legend, record producer, music devotee, and friend to so many, with stories from the artists who knew him best.</desc>
@@ -22486,19 +22369,6 @@ down.</desc>
     <episode-num system="SxxExx">S2027E03</episode-num>
     <episode-num system="xmltv_ns">2026.2.</episode-num>
     <episode-num system="original-air-date">2027-01-08</episode-num>
-  </programme>
-  <programme start="20270102103000 +0000" stop="20270102113229 +0000" channel="mjh-10-wa">
-    <title>The Dog House Australia</title>
-    <sub-title>Episode 11 of Season 2</sub-title>
-    <desc>Long-term resident Harley the American Bull cross is often overlooked due to his size, but will his personality help him find a new home? Meanwhile, Staffordshire Terrier mix Banksy turns on the charm</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/51f7b40ce20fed740c0f/image"/>
-    <episode-num system="SxxExx">S02E11</episode-num>
-    <episode-num system="xmltv_ns">1.10.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
   </programme>
   <programme start="20270102113229 +0000" stop="20270102123752 +0000" channel="mjh-10-wa">
     <title>Selling Houses Australia</title>
@@ -25000,19 +24870,6 @@ down.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102120020 +0000" channel="mjh-10bold-wa">
-    <title>JAG</title>
-    <sub-title>Life Or Death</sub-title>
-    <desc>Mac is assigned the personally distasteful task of representing a fellow Marine who is appealing his death sentence for the murder of three other Marines.</desc>
-    <category>Drama</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3da590233f34b8a1d60a/image"/>
-    <episode-num system="SxxExx">S05E13</episode-num>
-    <episode-num system="xmltv_ns">4.12.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20270102120020 +0000" stop="20270102130007 +0000" channel="mjh-10bold-wa">
     <title>NCIS</title>
     <sub-title>Ships In The Night</sub-title>
@@ -27476,32 +27333,6 @@ down.</desc>
     <episode-num system="SxxExx">S2019E442</episode-num>
     <episode-num system="xmltv_ns">2018.441.</episode-num>
     <episode-num system="original-air-date">2027-01-09</episode-num>
-  </programme>
-  <programme start="20270102110111 +0000" stop="20270102113006 +0000" channel="mjh-10peach-wa">
-    <title>Frasier</title>
-    <sub-title>Kissing Cousin</sub-title>
-    <desc>Roz's younger cousin comes to visit and makes her feel old. Meanwhile, Frasier learns that Kenny hasn't unpacked his boxes in his office, because he sees every job as temporary.</desc>
-    <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/7353f7598b7f6c41bca2/image"/>
-    <episode-num system="SxxExx">S10E04</episode-num>
-    <episode-num system="xmltv_ns">9.3.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102113006 +0000" stop="20270102115713 +0000" channel="mjh-10peach-wa">
-    <title>Two And A Half Men</title>
-    <sub-title>Camel Filters and Pheromones</sub-title>
-    <desc>The housekeeper's beautiful granddaughter comes to work with her and attracts the attention of the men. Alan tries to convince Judith that Charlie's house is good for Jake.</desc>
-    <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/9295bc49e8bfcb7242bc/image"/>
-    <episode-num system="SxxExx">S01E12</episode-num>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
   </programme>
   <programme start="20270102115713 +0000" stop="20270102122311 +0000" channel="mjh-10peach-wa">
     <title>Two And A Half Men</title>
@@ -31239,19 +31070,6 @@ down.</desc>
     <episode-num system="SxxExx">S2019E372</episode-num>
     <episode-num system="xmltv_ns">2018.371.</episode-num>
     <episode-num system="original-air-date">2027-01-09</episode-num>
-  </programme>
-  <programme start="20270102110355 +0000" stop="20270102113343 +0000" channel="mjh-10shake-wa">
-    <title>SpongeBob SquarePants</title>
-    <sub-title>Enemy In-Law/mermaidman And Barnacleboy VI - The Motion Picture</sub-title>
-    <desc>Mr. Krabs is horrified to learn Plankton is dating his mother! // SpongeBob sets out to make his own Mermaid Man movie using the original actors, fresh from the retirement home.</desc>
-    <category>Kids &amp; Family</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/e1000e430a754c421a25/image"/>
-    <episode-num system="SxxExx">S04E07</episode-num>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
   </programme>
   <programme start="20270102113343 +0000" stop="20270102133255 +0000" channel="mjh-10shake-wa">
     <title>Sonic The Hedgehog</title>
@@ -35594,20 +35412,6 @@ down.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme channel="mjh-bordersecurityaustralia-fast" start="20270102110404 +0000" stop="20270102113104 +0000">
-    <title>Border Security - Australia's Front Line</title>
-    <icon src="https://api.tvapi.com.au/images/BORD-022_medium.jpeg"/>
-    <desc>Go behind-the-scenes of our Immigration Customs and Quarantine departments. Customs officers on the waterfront find a massive cargo of illegal tobacco. Officers at the airport determine whether an Englishman is all that he appears to be and a woman arrives at Quarantine with a very dangerous package.</desc>
-    <sub-title>10.04 - 10.31pm</sub-title>
-    <category>REALITY SERIES</category>
-  </programme>
-  <programme channel="mjh-bordersecurityaustralia-fast" start="20270102113120 +0000" stop="20270102115720 +0000">
-    <title>Border Security - Australia's Front Line</title>
-    <icon src="https://api.tvapi.com.au/images/BORD-023_medium.jpeg"/>
-    <desc>Go behind-the-scenes of our Immigration Customs and Quarantine departments. A student lands in hot water with both Quarantine and Customs. What's in the bag? Customs also find an unusual amount of spending money on an arriving passenger. Plus Border Security's biggest drug busts - and their final verdict.</desc>
-    <sub-title>10.31 - 10.57pm</sub-title>
-    <category>REALITY SERIES</category>
-  </programme>
   <programme channel="mjh-bordersecurityaustralia-fast" start="20270102115806 +0000" stop="20270102122606 +0000">
     <title>Border Security - Australia's Front Line</title>
     <icon src="https://api.tvapi.com.au/images/BORD-024_medium.jpeg"/>
@@ -35615,15 +35419,19 @@ down.</desc>
     <sub-title>10.58 - 11.26pm</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="mjh-racing-fast">
-    <title>Racing Review</title>
-    <sub-title>Gawler</sub-title>
-    <desc>A full recap of racing from Gawler - Saturday, 12 December 2026</desc>
-    <category>Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/f9b6cd06808008126047/image"/>
-    <episode-num system="SxxExx">S2027E102</episode-num>
-    <episode-num system="xmltv_ns">2026.101.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
+  <programme channel="mjh-bordersecurityaustralia-fast" start="20270102122618 +0000" stop="20270102125218 +0000">
+    <title>Border Security - Australia's Front Line</title>
+    <icon src="https://api.tvapi.com.au/images/BORD-025_medium.jpeg"/>
+    <desc>Go behind-the-scenes of our Immigration Customs and Quarantine departments. The race is on as an illegal fishing boat tries desperately to evade capture. A random baggage search turns ugly. Customs discover a concealment in children's toys and a woman returning from Cuba lands in hot water after failing to declare wooden souvenirs.</desc>
+    <sub-title>11.26 - 11.52pm</sub-title>
+    <category>REALITY SERIES</category>
+  </programme>
+  <programme channel="mjh-bordersecurityaustralia-fast" start="20270102125244 +0000" stop="20270102132044 +0000">
+    <title>Border Security - Australia's Front Line</title>
+    <icon src="https://api.tvapi.com.au/images/BORD-028_medium.jpeg"/>
+    <desc>Go behind-the-scenes of our Immigration Customs and Quarantine departments. A flirtatious model arriving from London raises suspicion ... is the pretty woman just a model or a drug mule? Verbal punches are thrown around the customs hall when a passenger arriving from LA objects to his bags being searched. Is he hiding something?   A passenger from Hong Kong claims he's in Australia for a holiday but the contents of his bag reveal another story.</desc>
+    <sub-title>11.52pm - 12.20am</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme start="20270102113000 +0000" stop="20270102121500 +0000" channel="mjh-racing-fast">
     <title>Racing Review</title>
@@ -37286,20 +37094,6 @@ down.</desc>
     <episode-num system="xmltv_ns">2026.108.</episode-num>
     <episode-num system="original-air-date">2027-01-09</episode-num>
   </programme>
-  <programme channel="mjh-hardcorepawn-fast" start="20270102110010 +0000" stop="20270102112510 +0000">
-    <title>S11 E4 - Growing Pains</title>
-    <icon src="https://api.tvapi.com.au/images/HPWN11-004_medium.jpeg"/>
-    <desc>Les is always on the lookout for deals, but when he hears about a hook up for truckloads of brand new goods, he makes a move that could change the store forever.</desc>
-    <sub-title>S11 E4 - Growing Pains</sub-title>
-    <category>REALITY SERIES</category>
-  </programme>
-  <programme channel="mjh-hardcorepawn-fast" start="20270102112607 +0000" stop="20270102115207 +0000">
-    <title>S12 E1 - Meet The New Girl</title>
-    <icon src="https://api.tvapi.com.au/images/HPWN12-001_medium.jpeg"/>
-    <desc>Cousin Karen is ready to shake things up on the showroom floor and make some major sales - but Ashley is less than thrilled to have someone invading her turf. Will Karen be able to help out when Ashley's brash demeanor threatens to drive away customers? Or, is it Gold way, or the highway for the new girl? Plus, Seth checks out a red hot 1974 Camaro, and Les makes a friend from Holland.</desc>
-    <sub-title>S12 E1 - Meet The New Girl</sub-title>
-    <category>REALITY SERIES</category>
-  </programme>
   <programme channel="mjh-hardcorepawn-fast" start="20270102115207 +0000" stop="20270102121807 +0000">
     <title>S12 E2 - Cousin Competition</title>
     <icon src="https://api.tvapi.com.au/images/HPWN12-002_medium.jpeg"/>
@@ -37307,12 +37101,19 @@ down.</desc>
     <sub-title>S12 E2 - Cousin Competition</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme channel="mjh-racingwa-fast" start="20270102110000 +0000" stop="20270102120000 +0000">
-    <title>Racing WA</title>
-    <icon src="https://api.tvapi.com.au/v1/data/appconfig/p8/images/RacingWA25_Dark.jpg"/>
-    <desc>Racing WA</desc>
-    <sub-title>Racing WA</sub-title>
-    <category>GENERAL</category>
+  <programme channel="mjh-hardcorepawn-fast" start="20270102121808 +0000" stop="20270102124408 +0000">
+    <title>S12 E3 - Gold vs. Gold</title>
+    <icon src="https://api.tvapi.com.au/images/HPWN12-003_medium.jpeg"/>
+    <desc>Seth thinks Les is stuck in the past for hand delivering their gold to a refinery on the West Coast, and bets his dad that his new mail order service will provide a better return. But will the easy way pay off? Or cost the Golds a pretty penny? Plus, a senior strongman impresses the heck out of Ashley and Les, and Seth gets energized over an incredibly rare 1981 Bradley electric car.</desc>
+    <sub-title>S12 E3 - Gold vs. Gold</sub-title>
+    <category>REALITY SERIES</category>
+  </programme>
+  <programme channel="mjh-hardcorepawn-fast" start="20270102124409 +0000" stop="20270102131009 +0000">
+    <title>S13 E1 - Million Dollar Resolve</title>
+    <icon src="https://api.tvapi.com.au/images/HPWN13-001_medium.jpeg"/>
+    <desc>The Golds have the opportunity of a lifetime when they stumble upon pieces of art that could be worth millions. But will they strike it rich or will they be left holding the bag?</desc>
+    <sub-title>S13 E1 - Million Dollar Resolve</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-racingwa-fast" start="20270102120000 +0000" stop="20270102130000 +0000">
     <title>Racing WA</title>
@@ -37328,12 +37129,12 @@ down.</desc>
     <sub-title>Racing WA</sub-title>
     <category>GENERAL</category>
   </programme>
-  <programme channel="mjh-allsaints-fast" start="20270102104146 +0000" stop="20270102113046 +0000">
-    <title>All Saints S3 Episode 11</title>
-    <icon src="https://api.tvapi.com.au/images/AST-095_medium.jpeg"/>
-    <desc>As Luke faces the internal investigation into his supposed negligence, he is forced to defend himself, putting his career and relationship with Bron on the line.</desc>
-    <sub-title>Hearts And Minds</sub-title>
-    <category>DRAMA</category>
+  <programme channel="mjh-racingwa-fast" start="20270102140000 +0000" stop="20270102150000 +0000">
+    <title>Racing WA</title>
+    <icon src="https://api.tvapi.com.au/v1/data/appconfig/p8/images/RacingWA25_Dark.jpg"/>
+    <desc>Racing WA</desc>
+    <sub-title>Racing WA</sub-title>
+    <category>GENERAL</category>
   </programme>
   <programme channel="mjh-allsaints-fast" start="20270102113132 +0000" stop="20270102121932 +0000">
     <title>All Saints S3 Episode 12</title>
@@ -37349,12 +37150,12 @@ down.</desc>
     <sub-title>Blessed Release</sub-title>
     <category>DRAMA</category>
   </programme>
-  <programme channel="mjh-mythbusters-fast" start="20270102105158 +0000" stop="20270102114658 +0000">
-    <title>Greenscreen Special 1: Planes, Trains, Automobiles</title>
-    <icon src="https://api.tvapi.com.au/images/MYTH07-031_medium.jpeg"/>
-    <desc>The team get behind the wheel, ride the rails and take wing as we as we count down our favourite, most spectacular and downright daring transportation moments.</desc>
-    <sub-title>Greenscreen Special 1: Planes, Trains, Automobiles</sub-title>
-    <category>SCIENCE &amp; TECHNOLOGY</category>
+  <programme channel="mjh-allsaints-fast" start="20270102131013 +0000" stop="20270102135913 +0000">
+    <title>All Saints S3 Episode 14</title>
+    <icon src="https://api.tvapi.com.au/images/AST-098_medium.jpeg"/>
+    <desc>Disturbed by the unexpected death of a young patient, Mitch uncovers serious medical problems at All Saints' Rehabilitation Unit.</desc>
+    <sub-title>Rush To Judgement</sub-title>
+    <category>DRAMA</category>
   </programme>
   <programme channel="mjh-mythbusters-fast" start="20270102114701 +0000" stop="20270102124201 +0000">
     <title>Greenscreen Special 2: Wet &amp; Wild</title>
@@ -37370,19 +37171,12 @@ down.</desc>
     <sub-title>Greenscreen Special 3: Destinations Sciences</sub-title>
     <category>SCIENCE &amp; TECHNOLOGY</category>
   </programme>
-  <programme channel="mjh-travelaustralia-fast" start="20270102105232 +0000" stop="20270102111832 +0000">
-    <title>Weekender</title>
-    <icon src="https://api.tvapi.com.au/images/WEKN25-022_medium.jpeg"/>
-    <desc>We explore Baker's Duck! Al is in the kitchen making chicken bake. Kim shares breathtaking experiences in the Sunny Coast! Alana is in foodie heaven at Eat Local Month in the Scenic Rim!</desc>
-    <sub-title>9.52 - 10.18pm</sub-title>
-    <category>OTHER LIGHT ENTERTAINMENT</category>
-  </programme>
-  <programme channel="mjh-travelaustralia-fast" start="20270102111837 +0000" stop="20270102114437 +0000">
-    <title>Creek To Coast</title>
-    <icon src="https://api.tvapi.com.au/images/7CTC24-039_medium.jpeg"/>
-    <desc>Pack your bags and your pooch because we're exploring the south east's best pet-friendly destinations. Join Kim and Scott as they travel from the coast to the countryside, with their own fury friends.</desc>
-    <sub-title>10.18 - 10.44pm</sub-title>
-    <category>OTHER LIFESTYLE</category>
+  <programme channel="mjh-mythbusters-fast" start="20270102133711 +0000" stop="20270102143211 +0000">
+    <title>Repack Special 1: Mailbag Special</title>
+    <icon src="https://api.tvapi.com.au/images/MYTH07-034_medium.jpeg"/>
+    <desc>Kari, Grant and Tory have mail, a lot of mail! And this episode, the Mailbag Special is dedicated to answering as many viewer questions as possible.</desc>
+    <sub-title>Repack Special 1: Mailbag Special</sub-title>
+    <category>SCIENCE &amp; TECHNOLOGY</category>
   </programme>
   <programme channel="mjh-travelaustralia-fast" start="20270102114443 +0000" stop="20270102120943 +0000">
     <title>Sydney Weekender</title>
@@ -37391,12 +37185,19 @@ down.</desc>
     <sub-title>10.44 - 11.09pm</sub-title>
     <category>OTHER LIGHT ENTERTAINMENT</category>
   </programme>
-  <programme channel="mjh-aircrashinvestigations-fast" start="20270102110324 +0000" stop="20270102115324 +0000">
-    <title>Air Crash Investigations</title>
-    <icon src="https://api.tvapi.com.au/images/MDAY9-001_medium.jpeg"/>
-    <desc>August 22nd, 1985. With 137 people on board, the crew of British Air tours Flight 28 is preparing to leave Manchester Airport for the Greek island of Corfu. Just as the aircraft is accelerating, a loud 'thud' emanates from outside the plane. Investigators from the AAIB need to figure out how an emergency on an aeroplane that never even left the ground turned into one of the worst disasters in British aviation history.</desc>
-    <sub-title>Panic On The Runway</sub-title>
-    <category>OTHER DOCUMENTARY SERIES</category>
+  <programme channel="mjh-travelaustralia-fast" start="20270102121029 +0000" stop="20270102123629 +0000">
+    <title>Weekender</title>
+    <icon src="https://api.tvapi.com.au/images/WEKN25-023_medium.jpeg"/>
+    <desc>Alana is in the kitchen making prawn rolls! We taste delicious award-winning gelato. Vic checks out The Summit Cafe! Kim takes us to Bloomfield Track! Al is in Longreach exploring Outback Pioneers!</desc>
+    <sub-title>11.10 - 11.36pm</sub-title>
+    <category>OTHER LIGHT ENTERTAINMENT</category>
+  </programme>
+  <programme channel="mjh-travelaustralia-fast" start="20270102123634 +0000" stop="20270102130234 +0000">
+    <title>Creek To Coast</title>
+    <icon src="https://api.tvapi.com.au/images/7CTC-SHOW_medium.jpeg"/>
+    <desc>Deck the halls and drop the tyres, Scott and NOVA's Ash Bradnam hit the sand on K'gari for a perfect and Creeky Christmas special.</desc>
+    <sub-title>11.36pm - 12.02am</sub-title>
+    <category>OTHER LIFESTYLE</category>
   </programme>
   <programme channel="mjh-aircrashinvestigations-fast" start="20270102115356 +0000" stop="20270102124356 +0000">
     <title>Air Crash Investigations</title>
@@ -37410,6 +37211,13 @@ down.</desc>
     <icon src="https://api.tvapi.com.au/images/MDAY9-003_medium.jpeg"/>
     <desc>After getting into position over a tiny airfield, the first-ever public demonstration of Airbus A-320 turns into a disaster. The plane ploughs into a forest and is consumed by flames, becoming a public relations nightmare for Europe's aerospace industry. With such a huge investment on the line, there is enormous pressure on investigators to determine what happened. Was the pilot or the plane was at fault?</desc>
     <sub-title>Pilot vs Plane</sub-title>
+    <category>OTHER DOCUMENTARY SERIES</category>
+  </programme>
+  <programme channel="mjh-aircrashinvestigations-fast" start="20270102133500 +0000" stop="20270102142700 +0000">
+    <title>Air Crash Investigations</title>
+    <icon src="https://api.tvapi.com.au/images/MDAY10-001_medium.jpeg"/>
+    <desc>Making a routine one-hour journey from Berlin to Zurich, Crossair Flight 3597 is one of the last planes scheduled to land before the airport shuts down for the night. But just minutes before landing the pilots cannot find the runway and crashes into the treetops.</desc>
+    <sub-title>Cockpit Failure</sub-title>
     <category>OTHER DOCUMENTARY SERIES</category>
   </programme>
   <programme channel="mjh-betterhomesandgardens-fast" start="20270102105513 +0000" stop="20270102121213 +0000">
@@ -37433,13 +37241,6 @@ down.</desc>
     <sub-title>12.31 - 1.52am</sub-title>
     <category>HOUSE &amp; GARDEN</category>
   </programme>
-  <programme channel="mjh-cas33-fast" start="20270102104225 +0000" stop="20270102113225 +0000">
-    <title>Season 11 Ep 1</title>
-    <icon src="https://api.tvapi.com.au/images/YORK11-001_medium.jpeg"/>
-    <desc>Vets Julian Norton and Peter Wright continue to lead the programme as they introduce us to a whole range of clients and their animals of all shapes and sizes.</desc>
-    <sub-title>Season 11 Ep 1</sub-title>
-    <category>OTHER LIGHT ENTERTAINMENT</category>
-  </programme>
   <programme channel="mjh-cas33-fast" start="20270102113259 +0000" stop="20270102122459 +0000">
     <title>Season 11 Ep 2</title>
     <icon src="https://api.tvapi.com.au/images/YORK11-002_medium.jpeg"/>
@@ -37454,12 +37255,12 @@ down.</desc>
     <sub-title>Season 11 Ep 3</sub-title>
     <category>OTHER LIGHT ENTERTAINMENT</category>
   </programme>
-  <programme channel="mjh-csicrimesceneinvestigation-fast" start="20270102110219 +0000" stop="20270102115019 +0000">
-    <title>CSI: Crime Scene Investigation - Big Shots</title>
-    <icon src="https://api.tvapi.com.au/images/CSIN07-019_medium.jpeg"/>
-    <desc>Greg is forced to again contend with the hostile mother and brother of the hoodlum he killed in self-defense several months ago when the CSI team discovers that the brother is involved in a new murder case.</desc>
-    <sub-title>Big Shots</sub-title>
-    <category>CRIME/LAW &amp; ORDER SERIES</category>
+  <programme channel="mjh-cas33-fast" start="20270102131717 +0000" stop="20270102140817 +0000">
+    <title>Season 11 Ep 4</title>
+    <icon src="https://api.tvapi.com.au/images/YORK11-004_medium.jpeg"/>
+    <desc>Vets Julian Norton and Peter Wright continue to lead the programme as they introduce us to a whole range of clients and their animals of all shapes and sizes.</desc>
+    <sub-title>Season 11 Ep 4</sub-title>
+    <category>OTHER LIGHT ENTERTAINMENT</category>
   </programme>
   <programme channel="mjh-csicrimesceneinvestigation-fast" start="20270102115100 +0000" stop="20270102124100 +0000">
     <title>CSI: Crime Scene Investigation - Lab Rats</title>
@@ -37475,12 +37276,12 @@ down.</desc>
     <sub-title>Ending Happy</sub-title>
     <category>CRIME/LAW &amp; ORDER SERIES</category>
   </programme>
-  <programme channel="mjh-mightymachines-fast" start="20270102102141 +0000" stop="20270102111541 +0000">
-    <title>Mighty Trains</title>
-    <icon src="https://api.tvapi.com.au/images/MTRA03-001_medium.jpeg"/>
-    <desc>Mighty Trains rolls through Norway along the Bergen Line – described as one of the most amazing railway journeys in Europe.</desc>
-    <sub-title>Bergen Railway &amp; Nordland Line</sub-title>
-    <category>OTHER DOCUMENTARY SERIES</category>
+  <programme channel="mjh-csicrimesceneinvestigation-fast" start="20270102133213 +0000" stop="20270102142113 +0000">
+    <title>CSI: New York - Redemptio</title>
+    <icon src="https://api.tvapi.com.au/images/CSIY06-019_medium.jpeg"/>
+    <desc>A death row inmate's final request brings Dr. Hawkes to a Pennsylvania prison and face-to-face with a tragic incident that he has kept secret for many years, just as a prison riot erupts and traps Hawkes inside.</desc>
+    <sub-title>Redemptio</sub-title>
+    <category>CRIME/LAW &amp; ORDER SERIES</category>
   </programme>
   <programme channel="mjh-mightymachines-fast" start="20270102111613 +0000" stop="20270102120813 +0000">
     <title>Mighty Ships S2 E1</title>
@@ -37496,12 +37297,12 @@ down.</desc>
     <sub-title>Jumbo Fairplayer</sub-title>
     <category>OTHER DOCUMENTARY SERIES</category>
   </programme>
-  <programme channel="mjh-cas21-fast" start="20270102103324 +0000" stop="20270102112324 +0000">
-    <title>S9 E11 - Hoover Damned</title>
-    <icon src="https://api.tvapi.com.au/images/GSHU09-011_medium.png"/>
-    <desc>TAPS investigates paranormal activity at Boulder City Hospital in Nevada.</desc>
-    <sub-title>S9 E11 - Hoover Damned</sub-title>
-    <category>ENTERTAINMENT</category>
+  <programme channel="mjh-mightymachines-fast" start="20270102130017 +0000" stop="20270102135217 +0000">
+    <title>Mighty Ships S2 E3</title>
+    <icon src="https://api.tvapi.com.au/images/MTYS02-003_medium.jpeg"/>
+    <desc>Climb aboard for an exclusive look at some of the coolest working vessels in the world.</desc>
+    <sub-title>USS Nimitz</sub-title>
+    <category>OTHER DOCUMENTARY SERIES</category>
   </programme>
   <programme channel="mjh-cas21-fast" start="20270102112407 +0000" stop="20270102121407 +0000">
     <title>S9 E12 - Something in the Water</title>
@@ -37517,13 +37318,12 @@ down.</desc>
     <sub-title>S10 E04 - Over My Dead Body</sub-title>
     <category>ENTERTAINMENT</category>
   </programme>
-  <programme channel="mjh-onthecase-fast" start="20270102103504 +0000" stop="20270102112404 +0000">
-    <title>On The Case S5 E32</title>
-    <icon src="https://api.tvapi.com.au/images/ONTC05-032_medium.jpeg"/>
-    <desc>Before police can catch a depraved killer of a 15-year-old girl, they must first unravel a puzzling series of lies.
-</desc>
-    <sub-title>S5 E32 - Trapped By Lies</sub-title>
-    <category>DOCUMENTARY SERIES</category>
+  <programme channel="mjh-cas21-fast" start="20270102130538 +0000" stop="20270102135938 +0000">
+    <title>S11 E04 - Children in the Attic</title>
+    <icon src="https://api.tvapi.com.au/images/GSHU11-004_medium.jpeg"/>
+    <desc>A mother and son are entangled in phenomena with a frightening family from the past at one of the country's oldest yacht clubs.</desc>
+    <sub-title>S11 E04 - Children in the Attic</sub-title>
+    <category>ENTERTAINMENT</category>
   </programme>
   <programme channel="mjh-onthecase-fast" start="20270102112454 +0000" stop="20270102121354 +0000">
     <title>On The Case S6 E10</title>
@@ -37541,12 +37341,13 @@ down.</desc>
     <sub-title>S6 E11 - A Harvest Of Grief</sub-title>
     <category>DOCUMENTARY SERIES</category>
   </programme>
-  <programme channel="mjh-cas24-fast" start="20270102105310 +0000" stop="20270102114410 +0000">
-    <title>Bondi Vet</title>
-    <icon src="https://api.tvapi.com.au/images/BONV11-001_medium.jpeg"/>
-    <desc>Cocker spaniel Luna is rushed in to Scott after a shocking injury at a local park. Alex is urgently treating 3 year old Dash after he ate a bag of chocolate.</desc>
-    <sub-title>9.53 - 10.44pm</sub-title>
-    <category>ANIMALS</category>
+  <programme channel="mjh-onthecase-fast" start="20270102130437 +0000" stop="20270102135337 +0000">
+    <title>On The Case S6 E12</title>
+    <icon src="https://api.tvapi.com.au/images/ONTC06-012_medium.jpeg"/>
+    <desc>When Anita Andrews is savagely murdered inside her family's bar, police conclude that her killer was last patron she served that night.
+</desc>
+    <sub-title>S6 E12 - Last Call</sub-title>
+    <category>DOCUMENTARY SERIES</category>
   </programme>
   <programme channel="mjh-cas24-fast" start="20270102114439 +0000" stop="20270102123539 +0000">
     <title>Bondi Vet</title>
@@ -37560,6 +37361,13 @@ down.</desc>
     <icon src="https://api.tvapi.com.au/images/BONV11-003_medium.jpeg"/>
     <desc>Teddy the Groodle is in grave danger after eating an entire tube of toxic glue. Scott is alarmed when young Chihuahua Biggie suddenly stops breathing during surgery.</desc>
     <sub-title>11.36pm - 12.27am</sub-title>
+    <category>ANIMALS</category>
+  </programme>
+  <programme channel="mjh-cas24-fast" start="20270102132728 +0000" stop="20270102141828 +0000">
+    <title>Bondi Vet</title>
+    <icon src="https://api.tvapi.com.au/images/BONV11-004_medium.jpeg"/>
+    <desc>Scott’s patient Jinx has serious mouth issues because his baby teeth never fell out when the adult ones grew. Joe the joey suddenly stops breathing during surgery.</desc>
+    <sub-title>12.27 - 1.18am</sub-title>
     <category>ANIMALS</category>
   </programme>
   <programme channel="mjh-thechristmascollection-fast" start="20270102110239 +0000" stop="20270102123939 +0000">
@@ -37583,20 +37391,6 @@ down.</desc>
     <sub-title>Loving Christmas</sub-title>
     <category>Drama Movie</category>
   </programme>
-  <programme channel="mjh-cas26-fast" start="20270102105017 +0000" stop="20270102111617 +0000">
-    <title>(1997) Tragedy - Cyclone Raymond: Part 2</title>
-    <icon src="https://api.tvapi.com.au/images/HAW3-372_medium.jpeg"/>
-    <desc>Jesse organises a stripper for Steven's bucks night. Justine tries to rectify things with Tiegan. Summer Bay catches the tail end of Cyclone Raymond.</desc>
-    <sub-title>9.50 - 10.16pm</sub-title>
-    <category>DRAMA</category>
-  </programme>
-  <programme channel="mjh-cas26-fast" start="20270102111703 +0000" stop="20270102114303 +0000">
-    <title>(1997) Wedding - Rebecca &amp; Travis</title>
-    <icon src="https://api.tvapi.com.au/images/HAW3-415_medium.jpeg"/>
-    <desc>It's a nice day for a white wedding! Diana puts her foot down... Chloe's just not the right girl for her son. Ian returns to Summer Bay as he's really missed Pippa.</desc>
-    <sub-title>10.17 - 10.43pm</sub-title>
-    <category>DRAMA</category>
-  </programme>
   <programme channel="mjh-cas26-fast" start="20270102114356 +0000" stop="20270102120956 +0000">
     <title>(1998) Birth - Olivia Fraser Richards</title>
     <icon src="https://api.tvapi.com.au/images/HAW3-486_medium.jpeg"/>
@@ -37604,19 +37398,19 @@ down.</desc>
     <sub-title>10.43 - 11.09pm</sub-title>
     <category>DRAMA</category>
   </programme>
-  <programme channel="mjh-sonsanddaughters-fast" start="20270102105930 +0000" stop="20270102112630 +0000">
-    <title>Season 1 Episode 49</title>
-    <icon src="https://api.tvapi.com.au/images/SAD-049_medium.png"/>
-    <desc>Patricia's request for help presents Fiona with a dilemma. Charlie pushes Patricia towards an affair with David.</desc>
-    <sub-title>Season 1 Episode 49</sub-title>
-    <category>Drama Serial</category>
+  <programme channel="mjh-cas26-fast" start="20270102121033 +0000" stop="20270102123633 +0000">
+    <title>(1998) Tragedy - Alisa Held At Gunpoint</title>
+    <icon src="https://api.tvapi.com.au/images/HAW3-617_medium.jpeg"/>
+    <desc>A holdup at the diner ends in a shooting tragedy. Tom is crushed when Terri ends their hot romance. Chloe is feeling guilty about spending so much time with James.</desc>
+    <sub-title>11.10 - 11.36pm</sub-title>
+    <category>DRAMA</category>
   </programme>
-  <programme channel="mjh-sonsanddaughters-fast" start="20270102112721 +0000" stop="20270102115421 +0000">
-    <title>Season 1 Episode 50</title>
-    <icon src="https://api.tvapi.com.au/images/SAD-050_medium.png"/>
-    <desc>Patricia is shocked by the outcome of the barbeque. David and Gordon's first meeting has a less than friendly outcome.</desc>
-    <sub-title>Season 1 Episode 50</sub-title>
-    <category>Drama Serial</category>
+  <programme channel="mjh-cas26-fast" start="20270102123717 +0000" stop="20270102130317 +0000">
+    <title>(1999) Tragedy - Travis Rescues Gypsy</title>
+    <icon src="https://api.tvapi.com.au/images/HAW3-653_medium.jpeg"/>
+    <desc>The Nash family scream their terror as hungry flames surround and lock them in the burning house. </desc>
+    <sub-title>11.37pm - 12.03am</sub-title>
+    <category>DRAMA</category>
   </programme>
   <programme channel="mjh-sonsanddaughters-fast" start="20270102115451 +0000" stop="20270102122151 +0000">
     <title>Season 1 Episode 51</title>
@@ -37625,19 +37419,19 @@ down.</desc>
     <sub-title>Season 1 Episode 51</sub-title>
     <category>Drama Serial</category>
   </programme>
-  <programme channel="mjh-livgolfreplays-fast" start="20270102062030 +0000" stop="20270102112130 +0000">
-    <title>Round 1 | New York</title>
-    <icon src="https://api.tvapi.com.au/images/LIVG-SHOW_medium.jpeg"/>
-    <desc>The Big Apple plays host as LIV Golf's biggest stars descend on Trump Bedminster</desc>
-    <sub-title>Round 1 | New York</sub-title>
-    <category>GOLF</category>
+  <programme channel="mjh-sonsanddaughters-fast" start="20270102122242 +0000" stop="20270102124942 +0000">
+    <title>Season 1 Episode 52</title>
+    <icon src="https://api.tvapi.com.au/images/SAD-052_medium.png"/>
+    <desc>An upsetting discovery by Angela mars Stevie's big day. Fiona makes one of the biggest decisions of her life.</desc>
+    <sub-title>Season 1 Episode 52</sub-title>
+    <category>Drama Serial</category>
   </programme>
-  <programme channel="mjh-livgolfreplays-fast" start="20270102112141 +0000" stop="20270102120341 +0000">
-    <title>Round 2 | New York</title>
-    <icon src="https://api.tvapi.com.au/images/LIVG-SHOW_medium.jpeg"/>
-    <desc>Global golf's biggest stars converge on New York as LIV Golf arrives at Trump Bedminster.</desc>
-    <sub-title>Round 2 | New York</sub-title>
-    <category>GOLF</category>
+  <programme channel="mjh-sonsanddaughters-fast" start="20270102125018 +0000" stop="20270102131718 +0000">
+    <title>Season 1 Episode 53</title>
+    <icon src="https://api.tvapi.com.au/images/SAD-053_medium.png"/>
+    <desc>David and Patricia find themselves on opposite sides of the fence over Patricia's attempt to control the workers at Woombai. Rosie's antagonism threatens to undermine Patricia's authority.</desc>
+    <sub-title>Season 1 Episode 53</sub-title>
+    <category>Drama Serial</category>
   </programme>
   <programme channel="mjh-livgolfreplays-fast" start="20270102120356 +0000" stop="20270102173256 +0000">
     <title>Round 3 | New York</title>
@@ -37646,12 +37440,19 @@ down.</desc>
     <sub-title>Round 3 | New York</sub-title>
     <category>GOLF</category>
   </programme>
-  <programme channel="mjh-waterrats-fast" start="20270102105441 +0000" stop="20270102114341 +0000">
-    <title>Water Rats - S6 E30 - Remember This</title>
-    <icon src="https://api.tvapi.com.au/images/WARA06-030_medium.jpeg"/>
-    <desc>The detectives search for an explanation to the shooting death of a young man in a boatshed, a man whom police are quick to learn had a fascination with serial killers.</desc>
-    <sub-title>S6 E30 - Remember This</sub-title>
-    <category>DRAMA SERIAL</category>
+  <programme channel="mjh-livgolfreplays-fast" start="20270102173311 +0000" stop="20270102223511 +0000">
+    <title>Final Round | New York</title>
+    <icon src="https://api.tvapi.com.au/images/LIVG-SHOW_medium.jpeg"/>
+    <desc>After a thrilling week in New York, the tee for the title reaches the the final round</desc>
+    <sub-title>Final Round | New York</sub-title>
+    <category>GOLF</category>
+  </programme>
+  <programme channel="mjh-livgolfreplays-fast" start="20270102223536 +0000" stop="20270103031736 +0000">
+    <title>Round 1 | Indianapolis</title>
+    <icon src="https://api.tvapi.com.au/images/LIVG-SHOW_medium.jpeg"/>
+    <desc>LIV Golf descends on Indianapolis, with champions set to be crowned.</desc>
+    <sub-title>Round 1 | Indianapolis</sub-title>
+    <category>GOLF</category>
   </programme>
   <programme channel="mjh-waterrats-fast" start="20270102114435 +0000" stop="20270102123435 +0000">
     <title>Water Rats - S6 E31 - Vigilante</title>
@@ -37665,6 +37466,13 @@ down.</desc>
     <icon src="https://api.tvapi.com.au/images/WARA06-032_medium.jpeg"/>
     <desc>A religious cult becomes the target of the detectives' investigation when the body of a murder victim is pulled from the harbour near their commune.</desc>
     <sub-title>S6 E32 - Tribes</sub-title>
+    <category>DRAMA SERIAL</category>
+  </programme>
+  <programme channel="mjh-waterrats-fast" start="20270102132503 +0000" stop="20270102141303 +0000">
+    <title>Water Rats - S6 E33 - The Last Hurrah</title>
+    <icon src="https://api.tvapi.com.au/images/WARA06-033_medium.jpeg"/>
+    <desc>An attempt on the life of Charlie Driscoll prior to her murder trial has Jack convinced she is once again up to something and may be preparing to leave the country.</desc>
+    <sub-title>S6 E33 - The Last Hurrah</sub-title>
     <category>DRAMA SERIAL</category>
   </programme>
   <programme channel="mjh-7afl-fast" start="20270102092752 +0000" stop="20270102121652 +0000">
@@ -37709,13 +37517,6 @@ down.</desc>
     <sub-title>Kids &amp; Crime - A Search For Solution</sub-title>
     <category>NEWS</category>
   </programme>
-  <programme channel="mjh-wtn-fast" start="20270102110000 +0000" stop="20270102115100 +0000">
-    <title>Weekend Warriors</title>
-    <icon src="https://api.tvapi.com.au/images/WT003_medium.jpeg"/>
-    <desc>Tuna.com continues its winning streak, catching two fish in one day while the rest of the fleet struggles.</desc>
-    <sub-title>Weekend Warriors</sub-title>
-    <category>Documentary</category>
-  </programme>
   <programme channel="mjh-wtn-fast" start="20270102115129 +0000" stop="20270102124529 +0000">
     <title>Size Matters</title>
     <icon src="https://api.tvapi.com.au/images/WT004_medium.jpeg"/>
@@ -37730,12 +37531,12 @@ down.</desc>
     <sub-title>Greed, Ego &amp; Jealousy</sub-title>
     <category>Documentary</category>
   </programme>
-  <programme channel="mjh-winnersnlosers-fast" start="20270102103014 +0000" stop="20270102111914 +0000">
-    <title>Winners &amp; Losers S1 Ep13</title>
-    <icon src="https://api.tvapi.com.au/images/WILO-013_medium.jpeg"/>
-    <desc>The girls' worlds are turned upside town when Bec and Doug are involved in a serious car accident.</desc>
-    <sub-title>What Doesn't Kill You</sub-title>
-    <category>DRAMA</category>
+  <programme channel="mjh-wtn-fast" start="20270102134053 +0000" stop="20270102143453 +0000">
+    <title>Man v. Storm</title>
+    <icon src="https://api.tvapi.com.au/images/WT006_medium.jpeg"/>
+    <desc>Marciano risks the elements to hook a bluefin and finds himself with boat trouble in the midst of the storm.</desc>
+    <sub-title>Man v. Storm</sub-title>
+    <category>Documentary</category>
   </programme>
   <programme channel="mjh-winnersnlosers-fast" start="20270102111927 +0000" stop="20270102120827 +0000">
     <title>Winners &amp; Losers S1 Ep14</title>
@@ -37751,12 +37552,12 @@ down.</desc>
     <sub-title>Happiness Is A Delusion</sub-title>
     <category>DRAMA</category>
   </programme>
-  <programme channel="mjh-surveillancecentral-fast" start="20270102102313 +0000" stop="20270102111613 +0000">
-    <title>Caught On Dashcam</title>
-    <icon src="https://api.tvapi.com.au/images/CODC06-011_medium.jpeg"/>
-    <desc>From reckless idiots to movie sets, journey with us to the raging roads of Britain, and more, in another action-packed episode of Caught on Dashcam!</desc>
-    <sub-title>Season 6 Episode 11</sub-title>
-    <category>COMPILATION PROGRAM</category>
+  <programme channel="mjh-winnersnlosers-fast" start="20270102125923 +0000" stop="20270102134823 +0000">
+    <title>Winners &amp; Losers S1 Ep16 </title>
+    <icon src="https://api.tvapi.com.au/images/WILO-016_medium.jpeg"/>
+    <desc>After Callum stumbles upon Bec and Doug's new romance, they're forced to tell Matt and Sophie they're together. Publicly, Matt and Sophie take the news well. Privately, it's another story.</desc>
+    <sub-title>Dialing Up The Crazy</sub-title>
+    <category>DRAMA</category>
   </programme>
   <programme channel="mjh-surveillancecentral-fast" start="20270102111709 +0000" stop="20270102121009 +0000">
     <title>Caught On Dashcam</title>
@@ -37772,12 +37573,12 @@ down.</desc>
     <sub-title>11.10pm - 12.03am</sub-title>
     <category>COMPILATION PROGRAM</category>
   </programme>
-  <programme channel="mjh-outbacktruckers-fast" start="20270102104752 +0000" stop="20270102113852 +0000">
-    <title>Outback Truckers</title>
-    <icon src="https://api.tvapi.com.au/images/MUTR08-001_medium.jpeg"/>
-    <desc>Mick King fights off deadly bushfires to deliver to a fire ravaged community, an oversized load drives Athol Martin over the edge. Sludge hauls 3 high value vintage racers to a burn up in the desert.</desc>
-    <sub-title>9.47 - 10.38pm</sub-title>
-    <category>REALITY SERIES</category>
+  <programme channel="mjh-surveillancecentral-fast" start="20270102130417 +0000" stop="20270102135817 +0000">
+    <title>Caught On Dashcam</title>
+    <icon src="https://api.tvapi.com.au/images/CODC03-005_medium.jpeg"/>
+    <desc>Hold tight as Caught on Dashcam takes you on a journey of thrills and spills! From jaw-dropping crashes, spectacular failures, and animal road rage!</desc>
+    <sub-title>12.04 - 12.58am</sub-title>
+    <category>COMPILATION PROGRAM</category>
   </programme>
   <programme channel="mjh-outbacktruckers-fast" start="20270102113932 +0000" stop="20270102123032 +0000">
     <title>Outback Truckers</title>
@@ -37793,19 +37594,12 @@ down.</desc>
     <sub-title>11.31pm - 12.22am</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme channel="mjh-anglersparadise-fast" start="20270102105054 +0000" stop="20270102111754 +0000">
-    <title>Merv Hughes Fishing</title>
-    <icon src="https://api.tvapi.com.au/images/MHFI08-011_medium.jpeg"/>
-    <desc>Merv Hughes Fishing is a light hearted fishing show with some ripping catches, a few yarns (mostly true), mateship and of course a splash of comedy thrown in.</desc>
-    <sub-title>Dundee Beach</sub-title>
-    <category>OTHER LIGHT ENTERTAINMENT</category>
-  </programme>
-  <programme channel="mjh-anglersparadise-fast" start="20270102111851 +0000" stop="20270102120351 +0000">
-    <title>Mark Berg's Fishing Addiction</title>
-    <icon src="https://api.tvapi.com.au/images/MBFA08-006_medium.jpeg"/>
-    <desc>The team surprise a young man from WA who needs a heart transplant with a fishing adventure to the Northern Territory. It's a moving experience as we see this young mans fishing dreams come true.</desc>
-    <sub-title>Clearwater Island With James</sub-title>
-    <category>SPORTS OTHER</category>
+  <programme channel="mjh-outbacktruckers-fast" start="20270102132251 +0000" stop="20270102141351 +0000">
+    <title>Outback Truckers</title>
+    <icon src="https://api.tvapi.com.au/images/MUTR09-002_medium.jpeg"/>
+    <desc>The stakes are high as Danyelle and Anthony Haigh battle extreme heat and dust drilling in search of life-giving water for one of the most remote cattle stations in Australia.</desc>
+    <sub-title>12.22 - 1.13am</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-anglersparadise-fast" start="20270102120400 +0000" stop="20270102125500 +0000">
     <title>Mark Berg's Fishing Addiction</title>
@@ -37814,12 +37608,19 @@ down.</desc>
     <sub-title>PCB With John - Part 1</sub-title>
     <category>SPORTS OTHER</category>
   </programme>
-  <programme channel="mjh-truckinghell-fast" start="20270102103011 +0000" stop="20270102111911 +0000">
-    <title>Season 9 Episode 2</title>
-    <icon src="https://api.tvapi.com.au/images/TRKH09-002_medium.jpeg"/>
-    <desc>After a garage fire, Dean and Daniel clear 11 wrecks. Mouse rescues a skylift truck from a muddy lane, while the team tackles a 16m HGV rollover on the A43.</desc>
-    <sub-title>Season 9 Episode 2</sub-title>
-    <category>LIGHT ENTERTAINMENT</category>
+  <programme channel="mjh-anglersparadise-fast" start="20270102125509 +0000" stop="20270102134609 +0000">
+    <title>Hook Line And Sinker</title>
+    <icon src="https://api.tvapi.com.au/images/HOLS19-011_medium.jpeg"/>
+    <desc>Join Nick Duigan and Andrew Hart on a fishing adventure around Australia and the world.</desc>
+    <sub-title>11.55pm - 12.46am</sub-title>
+    <category>OTHER LIGHT ENTERTAINMENT</category>
+  </programme>
+  <programme channel="mjh-anglersparadise-fast" start="20270102134619 +0000" stop="20270102141219 +0000">
+    <title>Al McGlashan's Fish'n With Mates</title>
+    <icon src="https://api.tvapi.com.au/images/ALFI09-001_medium.jpeg"/>
+    <desc>Fish'n with Mates brings Al McGlashan together with some of his best fishing friends from around the World.</desc>
+    <sub-title>Chasing Yellows</sub-title>
+    <category>OTHER SPORT</category>
   </programme>
   <programme channel="mjh-truckinghell-fast" start="20270102111930 +0000" stop="20270102120830 +0000">
     <title>Season 9 Episode 3</title>
@@ -37835,25 +37636,32 @@ down.</desc>
     <sub-title>Season 9 Episode 4</sub-title>
     <category>LIGHT ENTERTAINMENT</category>
   </programme>
-  <programme channel="mjh-judgejudy-fast" start="20270102111300 +0000" stop="20270102113900 +0000">
-    <title>Judge Judy</title>
-    <icon src="https://api.tvapi.com.au/images/JUJU-SHOW_medium.jpeg"/>
-    <desc>Welcome to the courtroom of Judge Judith Sheindlin. The cases are real, the people are real, and the rulings are final</desc>
-    <sub-title>10.13 - 10.39pm</sub-title>
-    <category>OTHER REALITY TELEVISION</category>
-  </programme>
-  <programme channel="mjh-judgejudy-fast" start="20270102113903 +0000" stop="20270102120503 +0000">
-    <title>Judge Judy</title>
-    <icon src="https://api.tvapi.com.au/images/JUJU-SHOW_medium.jpeg"/>
-    <desc>Welcome to the courtroom of Judge Judith Sheindlin. The cases are real, the people are real, and the rulings are final</desc>
-    <sub-title>10.39 - 11.05pm</sub-title>
-    <category>OTHER REALITY TELEVISION</category>
+  <programme channel="mjh-truckinghell-fast" start="20270102125717 +0000" stop="20270102135017 +0000">
+    <title>Season 1 Episode 5</title>
+    <icon src="https://api.tvapi.com.au/images/TRKH01-005_medium.jpeg"/>
+    <desc>On one of the UK's busiest roads, a jack-knifed HGV has careered through the front-garden of a property and onto a neighbouring ditch.</desc>
+    <sub-title>Season 1 Episode 5</sub-title>
+    <category>LIGHT ENTERTAINMENT</category>
   </programme>
   <programme channel="mjh-judgejudy-fast" start="20270102120506 +0000" stop="20270102123106 +0000">
     <title>Judge Judy</title>
     <icon src="https://api.tvapi.com.au/images/JUJU-SHOW_medium.jpeg"/>
     <desc>Welcome to the courtroom of Judge Judith Sheindlin. The cases are real, the people are real, and the rulings are final</desc>
     <sub-title>11.05 - 11.31pm</sub-title>
+    <category>OTHER REALITY TELEVISION</category>
+  </programme>
+  <programme channel="mjh-judgejudy-fast" start="20270102123108 +0000" stop="20270102125708 +0000">
+    <title>Judge Judy</title>
+    <icon src="https://api.tvapi.com.au/images/JUJU-SHOW_medium.jpeg"/>
+    <desc>Welcome to the courtroom of Judge Judith Sheindlin. The cases are real, the people are real, and the rulings are final</desc>
+    <sub-title>11.31 - 11.57pm</sub-title>
+    <category>OTHER REALITY TELEVISION</category>
+  </programme>
+  <programme channel="mjh-judgejudy-fast" start="20270102125711 +0000" stop="20270102132311 +0000">
+    <title>Judge Judy</title>
+    <icon src="https://api.tvapi.com.au/images/JUJU-SHOW_medium.jpeg"/>
+    <desc>Welcome to the courtroom of Judge Judith Sheindlin. The cases are real, the people are real, and the rulings are final</desc>
+    <sub-title>11.57pm - 12.23am</sub-title>
     <category>OTHER REALITY TELEVISION</category>
   </programme>
   <programme channel="mjh-all-starcinema-fast" start="20270102111217 +0000" stop="20270102125917 +0000">
@@ -37877,20 +37685,6 @@ down.</desc>
     <sub-title>1.39 - 3.24am</sub-title>
     <category>ACTION MOVIE</category>
   </programme>
-  <programme channel="mjh-bluelight-fast" start="20270102111338 +0000" stop="20270102113938 +0000">
-    <title>The Force - Behind The Line</title>
-    <icon src="https://api.tvapi.com.au/images/TRUE10-019_medium.jpeg"/>
-    <desc>Police stop a suspicious looking car at traffic lights. A subsequent search of the car locates drugs and the car is seized for 28 days as the driver has no valid Motor Drivers Licence.</desc>
-    <sub-title>10.13 - 10.39pm</sub-title>
-    <category>REALITY SERIES</category>
-  </programme>
-  <programme channel="mjh-bluelight-fast" start="20270102114038 +0000" stop="20270102120538 +0000">
-    <title>Highway Patrol</title>
-    <icon src="https://api.tvapi.com.au/images/HWYP5-006_medium.jpeg"/>
-    <desc>Senior Constable Dean Pickering has seen a lot of young men die on the roads so he's enraged when he spots three carloads of teenagers racing each other and even worse, half climbing out of their vehicles at speed. Our best police officers rely on their gut instincts and Leading Senior Constable Mustafa Emin does just that when he spies a suspicious looking vehicle.</desc>
-    <sub-title>Dicing With Death</sub-title>
-    <category>OTHER REALITY TELEVISION</category>
-  </programme>
   <programme channel="mjh-bluelight-fast" start="20270102120621 +0000" stop="20270102123321 +0000">
     <title>The Force - Behind The Line</title>
     <icon src="https://api.tvapi.com.au/images/TRUE8-015_medium.jpeg"/>
@@ -37898,19 +37692,12 @@ down.</desc>
     <sub-title>11.06 - 11.33pm</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme channel="mjh-medicalnrescue-fast" start="20270102105435 +0000" stop="20270102111935 +0000">
-    <title>Medical Emergency</title>
-    <icon src="https://api.tvapi.com.au/images/MDEM4-019_medium.jpeg"/>
-    <desc>A man goes to his GP and discovers his life is in danger; a trail biker is in trouble after hitting a tree at high speed and a schoolgirl's hiking trip ends in a dramatic rescue.</desc>
-    <sub-title>9.54 - 10.19pm</sub-title>
-    <category>REALITY SERIES</category>
-  </programme>
-  <programme channel="mjh-medicalnrescue-fast" start="20270102112011 +0000" stop="20270102114711 +0000">
-    <title>Medical Emergency</title>
-    <icon src="https://api.tvapi.com.au/images/MDEM4-020_medium.jpeg"/>
-    <desc>A forty-two year-old father of three undergoes urgent brain surgery; a woman's horse tramples on her chest and a road trip to see a concert ends in the Emergency Department.</desc>
-    <sub-title>10.20 - 10.47pm</sub-title>
-    <category>REALITY SERIES</category>
+  <programme channel="mjh-bluelight-fast" start="20270102123323 +0000" stop="20270102125823 +0000">
+    <title>Highway Patrol</title>
+    <icon src="https://api.tvapi.com.au/images/HWYP5-007_medium.jpeg"/>
+    <desc>Alcohol and testosterone can be an explosive combination and sure enough, things get well out of hand when a group of men gather to mourn their dead mate. Two young men decide to flaunt their illegally modified muscle car in front of two constables. A mother's attempt to teach her daughter to drive goes horribly wrong when the teenager drives smack, bang through the side of a house.</desc>
+    <sub-title>Street Revolt</sub-title>
+    <category>OTHER REALITY TELEVISION</category>
   </programme>
   <programme channel="mjh-medicalnrescue-fast" start="20270102114742 +0000" stop="20270102123842 +0000">
     <title>Mt. Hutt Rescue</title>
@@ -37919,12 +37706,19 @@ down.</desc>
     <sub-title>Mt. Hutt Rescue S1 Ep: 1</sub-title>
     <category>OTHER DOCUMENTARY SERIES</category>
   </programme>
-  <programme channel="mjh-blueheelers-fast" start="20270102110227 +0000" stop="20270102115227 +0000">
-    <title>Blue Heelers S7 E21</title>
-    <icon src="https://api.tvapi.com.au/images/BLUH7-021_medium.jpeg"/>
-    <desc>A mystery unfolds on night patrol when Jack and Jo stumble across a troubled stranger who carries a message for the Heelers that they won't forget.</desc>
-    <sub-title>Starry Starry Night</sub-title>
-    <category>DRAMA</category>
+  <programme channel="mjh-medicalnrescue-fast" start="20270102123901 +0000" stop="20270102130101 +0000">
+    <title>Surf Patrol</title>
+    <icon src="https://api.tvapi.com.au/images/SPTL-001_medium.jpeg"/>
+    <desc>A fine Summer's day in Surfer's Paradise has drawn thousands to the beach, but their fun is cut short when a seven-year-old boy goes missing. Meanwhile, the crew of a lifesaver rescue helicopter has their work cut out for them when a small boat goes missing in treacherous conditions. With the boat crew in distress, can the helicopter reach them in time?</desc>
+    <sub-title>11.39pm - 12.01am</sub-title>
+    <category>OTHER REALITY TELEVISION</category>
+  </programme>
+  <programme channel="mjh-medicalnrescue-fast" start="20270102130122 +0000" stop="20270102132622 +0000">
+    <title>Medical Emergency</title>
+    <icon src="https://api.tvapi.com.au/images/MDEM-001_medium.jpeg"/>
+    <desc>Dramatic real-life series, following the lives of the staff at The Alfred Hospital Emergency and Trauma Centre in Melbourne.</desc>
+    <sub-title>12.01 - 12.26am</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-blueheelers-fast" start="20270102115327 +0000" stop="20270102124427 +0000">
     <title>Blue Heelers S7 E22</title>
@@ -37940,12 +37734,12 @@ down.</desc>
     <sub-title>The Game</sub-title>
     <category>DRAMA</category>
   </programme>
-  <programme channel="mjh-kitchennightmares-fast" start="20270102105114 +0000" stop="20270102114014 +0000">
-    <title>The Keating</title>
-    <icon src="https://api.tvapi.com.au/images/HELL01-002_medium.jpeg"/>
-    <desc>Gordon Ramsay tries to save a landmark San Diego hotel.</desc>
-    <sub-title>The Keating</sub-title>
-    <category>REALITY SERIES</category>
+  <programme channel="mjh-blueheelers-fast" start="20270102133718 +0000" stop="20270102142818 +0000">
+    <title>Blue Heelers S7 E24</title>
+    <icon src="https://api.tvapi.com.au/images/BLUH7-024_medium.jpeg"/>
+    <desc>Tom's faith is put to the test when he witnesses a young boy come back to life after a fatal car crash. The town believes Tom has performed a miracle and the news draws a circus.</desc>
+    <sub-title>Miracle At Rabbit Creek</sub-title>
+    <category>DRAMA</category>
   </programme>
   <programme channel="mjh-kitchennightmares-fast" start="20270102114113 +0000" stop="20270102122913 +0000">
     <title>M'Dears Bakery And Bistro</title>
@@ -37961,12 +37755,12 @@ down.</desc>
     <sub-title>Social</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme channel="mjh-acountrypractice-fast" start="20270102110828 +0000" stop="20270102120328 +0000">
-    <title>S5 E59 - Breaking Point - Part 1</title>
-    <icon src="https://api.tvapi.com.au/images/CNP-339_medium.png"/>
-    <desc>Esme shocks everyone when she returns from Mudgee looking like a new woman.</desc>
-    <sub-title>S5 E59 - Breaking Point - Part 1</sub-title>
-    <category>Drama Serial</category>
+  <programme channel="mjh-kitchennightmares-fast" start="20270102131802 +0000" stop="20270102140902 +0000">
+    <title>La Galleria 33 - Part 1</title>
+    <icon src="https://api.tvapi.com.au/images/KNUS06-001_medium.jpeg"/>
+    <desc>American restaurants receive a wake up call they'll never forget as week by week a struggling restaurant receives the Gordon Ramsay treatment.</desc>
+    <sub-title>La Galleria 33 - Part 1</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-acountrypractice-fast" start="20270102120416 +0000" stop="20270102125716 +0000">
     <title>S5 E60 - Breaking Point - Part 2</title>
@@ -37982,12 +37776,12 @@ down.</desc>
     <sub-title>S5 E61 - Once Bitten, Twice Shy - Part 1</sub-title>
     <category>Drama Serial</category>
   </programme>
-  <programme channel="mjh-truecrimefiles-fast" start="20270102103730 +0000" stop="20270102112630 +0000">
-    <title>World's Most Evil Killers</title>
-    <icon src="https://api.tvapi.com.au/images/WEKI05-014_medium.jpeg"/>
-    <desc>Ali Qazimaj is an Albanian conman who brutally murdered an elderly couple in 2016.</desc>
-    <sub-title>ALI QAZIMIAJ</sub-title>
-    <category>TRUE CRIME</category>
+  <programme channel="mjh-acountrypractice-fast" start="20270102135348 +0000" stop="20270102144848 +0000">
+    <title>S5 E62 - Once Bitten, Twice Shy - Part 2</title>
+    <icon src="https://api.tvapi.com.au/images/CNP-342_medium.png"/>
+    <desc>Cookie is nowhere to be found when his wife collapses and needs a lifesaving operation.</desc>
+    <sub-title>S5 E62 - Once Bitten, Twice Shy - Part 2</sub-title>
+    <category>Drama Serial</category>
   </programme>
   <programme channel="mjh-truecrimefiles-fast" start="20270102112702 +0000" stop="20270102121802 +0000">
     <title>World's Most Evil Killers</title>
@@ -38001,6 +37795,13 @@ down.</desc>
     <icon src="https://api.tvapi.com.au/images/WEKI05-016_medium.jpeg"/>
     <desc>Keith Jesperson started his 5-year killing spree in January 1990 just outside of Portland. His victim list would end with seven more people, all women, who he strangled in states across the country.</desc>
     <sub-title>KEITH JESPERSON</sub-title>
+    <category>TRUE CRIME</category>
+  </programme>
+  <programme channel="mjh-truecrimefiles-fast" start="20270102130853 +0000" stop="20270102135853 +0000">
+    <title>World's Most Evil Killers</title>
+    <icon src="https://api.tvapi.com.au/images/WEKI05-017_medium.jpeg"/>
+    <desc>Dayton Leroy Rogers, also known as the "The Molalla Forest Killer," has been called one of the most sadistic and prolific serial killers in Oregon history.</desc>
+    <sub-title>DAYTON LEYROY ROGERS</sub-title>
     <category>TRUE CRIME</category>
   </programme>
   <programme channel="mjh-art-fast" start="20270102110115 +0000" stop="20270102120915 +0000">
@@ -38023,15 +37824,6 @@ down.</desc>
     <desc>Old friends Keith Duffy and Brian McFadden stage a battle of the boy bands.</desc>
     <sub-title>Brian McFadden and Keith Duffy</sub-title>
     <category>history</category>
-  </programme>
-  <programme start="20270102093043 +0000" stop="20270102113035 +0000" channel="mjh-7bravo-fast">
-    <title>Johnny English</title>
-    <desc>After a sudden attack on MI5, Johnny English, Britain's most confident yet unintelligent spy, becomes Britain's only spy.</desc>
-    <category>Action &amp; Adventure</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/af6d77a91a670f3aba46/image"/>
-    <rating>
-      <value>PG</value>
-    </rating>
   </programme>
   <programme start="20270102113035 +0000" stop="20270102123528 +0000" channel="mjh-7bravo-fast">
     <title>House Of Villains</title>
@@ -40114,13 +39906,6 @@ down.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme channel="mjh-heki-fast" start="20270102104533 +0000" stop="20270102113633 +0000">
-    <title>14 Chefs Compete</title>
-    <icon src="https://api.tvapi.com.au/images/1-5021-0171-003_HellsKitchenUSA_SR12_EP07-ENG_TD_medium.jpeg"/>
-    <desc>Pairs from each team create a pizza dish to present to VIP guest judge Chef Wolfgang Puck.</desc>
-    <sub-title>14 Chefs Compete</sub-title>
-    <category>Entertainment</category>
-  </programme>
   <programme channel="mjh-heki-fast" start="20270102113648 +0000" stop="20270102122748 +0000">
     <title>13 Chefs Compete</title>
     <icon src="https://api.tvapi.com.au/images/1-5021-0172-003_HellsKitchenUSA_SR12_EP08-ENG_TD_medium.jpeg"/>
@@ -40135,12 +39920,12 @@ down.</desc>
     <sub-title>12 Chefs Compete</sub-title>
     <category>Entertainment</category>
   </programme>
-  <programme channel="mjh-belowdeckvault-fast" start="20270102104126 +0000" stop="20270102112826 +0000">
-    <title>Bizarre Love Triangle</title>
-    <icon src="https://api.tvapi.com.au/images/4NBCU1574-SHOW_medium.jpeg"/>
-    <desc>While the crew works hard to pull off a magical picnic for the guests on the island of Capri, Joao earns the praise of Captain Sandy for putting out all the water toys as the solo deckie. Later, rough seas force Captain Sandy to maneuver the boat during dinner service to help a sea sick charter guest. After the guests depart, Captain Sandy announces a crew day off and Brooke throws Hannah a fake 30th birthday dock party.</desc>
-    <sub-title>Bizarre Love Triangle</sub-title>
-    <category>REALITY SERIES</category>
+  <programme channel="mjh-heki-fast" start="20270102131916 +0000" stop="20270102141016 +0000">
+    <title>11 Chefs Compete</title>
+    <icon src="https://api.tvapi.com.au/images/1-5021-0174-003_HellsKitchenUSA_SR12_EP10-ENG_TD_medium.jpeg"/>
+    <desc>The teams are tasked with recreating dishes from Gordon's gastropub menu.</desc>
+    <sub-title>11 Chefs Compete</sub-title>
+    <category>Entertainment</category>
   </programme>
   <programme channel="mjh-belowdeckvault-fast" start="20270102112835 +0000" stop="20270102121435 +0000">
     <title>The Safety Dance</title>
@@ -40154,6 +39939,13 @@ down.</desc>
     <icon src="https://api.tvapi.com.au/images/4NBCU2330-S1T8_medium.jpeg"/>
     <desc>The Thalassa crew hosts a prom night for the charter guests after their first adventure to the Great Barrier Reef.</desc>
     <sub-title>Prom Night</sub-title>
+    <category>REALITY SERIES</category>
+  </programme>
+  <programme channel="mjh-belowdeckvault-fast" start="20270102130057 +0000" stop="20270102135757 +0000">
+    <title>Squid Games</title>
+    <icon src="https://api.tvapi.com.au/images/4NBCU2330-S1T9_medium.jpeg"/>
+    <desc>Magda oversteps her boundaries with Aesha &amp; Captain Jason's colleague charters Motor Yacht Thalassa for a bachelor party.</desc>
+    <sub-title>Squid Games</sub-title>
     <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-misc502-fast" start="20270102083000 +0000" stop="20270102143000 +0000">
@@ -40170,13 +39962,6 @@ down.</desc>
     <sub-title>7.20pm - 1.30am</sub-title>
     <category>MOTORSPORT</category>
   </programme>
-  <programme channel="mjh-etc-fast" start="20270102104134 +0000" stop="20270102113334 +0000">
-    <title>Worcestershire</title>
-    <icon src="https://api.tvapi.com.au/images/BUZ_ETCR00110_medium.jpeg"/>
-    <desc>Jules seeks Worcestershire character property for couple with £650K.</desc>
-    <sub-title>Worcestershire</sub-title>
-    <category>Factual</category>
-  </programme>
   <programme channel="mjh-etc-fast" start="20270102113429 +0000" stop="20270102122829 +0000">
     <title>Dorset</title>
     <icon src="https://api.tvapi.com.au/images/BUZ_ETCR00111_medium.jpeg"/>
@@ -40191,12 +39976,12 @@ down.</desc>
     <sub-title>Dorset</sub-title>
     <category>Factual</category>
   </programme>
-  <programme channel="mjh-therealhousewivesvault-fast" start="20270102110624 +0000" stop="20270102115324 +0000">
-    <title>Naughty-ical By Nature</title>
-    <icon src="https://api.tvapi.com.au/images/4NBCU741-S14T10_medium.jpeg"/>
-    <desc>Erin catches Brynn up on the newest tension between Sai and Jessel. During the group's picture-perfect boat day, Jessel clashes with Erin and Sai while Brynn and Jenna get closer than ever.</desc>
-    <sub-title>Naughty-ical By Nature</sub-title>
-    <category>REALITY SERIES</category>
+  <programme channel="mjh-etc-fast" start="20270102132208 +0000" stop="20270102141608 +0000">
+    <title>Hampshire</title>
+    <icon src="https://api.tvapi.com.au/images/BUZ_ETCR00113_medium.jpeg"/>
+    <desc>Denise aids retired couple seeking rural Hampshire home with £500K.</desc>
+    <sub-title>Hampshire</sub-title>
+    <category>Factual</category>
   </programme>
   <programme channel="mjh-therealhousewivesvault-fast" start="20270102115331 +0000" stop="20270102124031 +0000">
     <title>The Case Of The Missing Phone</title>
@@ -40212,19 +39997,12 @@ down.</desc>
     <sub-title>Well Healed</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme channel="mjh-cricketgold-fast" start="20270102104846 +0000" stop="20270102111746 +0000">
-    <title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 1</title>
-    <icon src="https://api.tvapi.com.au/images/CRG00-141247_medium.jpeg"/>
-    <desc>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 1</desc>
-    <sub-title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 1</sub-title>
-    <category>Sport</category>
-  </programme>
-  <programme channel="mjh-cricketgold-fast" start="20270102111846 +0000" stop="20270102114846 +0000">
-    <title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 2</title>
-    <icon src="https://api.tvapi.com.au/images/CRG00-141248_medium.jpeg"/>
-    <desc>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 2</desc>
-    <sub-title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 2</sub-title>
-    <category>Sport</category>
+  <programme channel="mjh-therealhousewivesvault-fast" start="20270102132746 +0000" stop="20270102141346 +0000">
+    <title>Not My Cup Of Tee</title>
+    <icon src="https://api.tvapi.com.au/images/4NBCU947-S18T4_medium.jpeg"/>
+    <desc>After Katie shares controversial information about Heather, the two come head-to-head at Katie's golf event. Jenn is upset with Emily for her comments about her financial woes. Meanwhile, Vicki and Shannon discuss the future of their live show without Tamra as their Tres Amiga, but things take a turn when Shannon reveals John is demanding $75,000.</desc>
+    <sub-title>Not My Cup Of Tee</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-cricketgold-fast" start="20270102114846 +0000" stop="20270102121846 +0000">
     <title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 3</title>
@@ -40233,12 +40011,19 @@ down.</desc>
     <sub-title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 3</sub-title>
     <category>Sport</category>
   </programme>
-  <programme channel="mjh-botchedvault-fast" start="20270102105753 +0000" stop="20270102113953 +0000">
-    <title>Pinched Perfect</title>
-    <icon src="https://api.tvapi.com.au/images/4NBCU105-S3T3_medium.png"/>
-    <desc>Paul helps singer Norwood Young find his voice again by performing a revision rhinoplasty.</desc>
-    <sub-title>Pinched Perfect</sub-title>
-    <category>REALITY SERIES</category>
+  <programme channel="mjh-cricketgold-fast" start="20270102121846 +0000" stop="20270102124846 +0000">
+    <title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 4</title>
+    <icon src="https://api.tvapi.com.au/images/CRG00-141250_medium.jpeg"/>
+    <desc>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 4</desc>
+    <sub-title>RAPID REWIND - 2002/03 Ashes - 4th Test, Day 4</sub-title>
+    <category>Sport</category>
+  </programme>
+  <programme channel="mjh-cricketgold-fast" start="20270102124846 +0000" stop="20270102144746 +0000">
+    <title>Australia v India - 1st Test - 2003/04 Border-Ga</title>
+    <icon src="https://api.tvapi.com.au/images/CRG00-119088_medium.jpeg"/>
+    <desc>Australia v India - 1st Test - 2003/04 Border-Gavaskar Trophy</desc>
+    <sub-title>Australia v India - 1st Test - 2003/04 Border-Ga</sub-title>
+    <category>Sport</category>
   </programme>
   <programme channel="mjh-botchedvault-fast" start="20270102114033 +0000" stop="20270102122733 +0000">
     <title>The Boob Fountain of Youth</title>
@@ -40254,12 +40039,12 @@ down.</desc>
     <sub-title>Comic Proportions</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme channel="mjh-ncis-fast" start="20270102110321 +0000" stop="20270102115121 +0000">
-    <title>Watch Over Me</title>
-    <icon src="https://api.tvapi.com.au/images/NCIN01-007_medium.jpeg"/>
-    <desc>The team investigate the murder of a Navy officer assigned as a tech liaison with a private developer. Pride turns the carport into an auto shop.</desc>
-    <sub-title>Watch Over Me</sub-title>
-    <category>CRIME/LAW &amp; ORDER SERIES</category>
+  <programme channel="mjh-botchedvault-fast" start="20270102131443 +0000" stop="20270102140143 +0000">
+    <title>All Twerk and No Play</title>
+    <icon src="https://api.tvapi.com.au/images/4NBCU105-S4T3_medium.jpeg"/>
+    <desc>Dr Dubrow helps a woman with boobs gone bad get her sexy back and a bodybuilder get back in the gym. The doctors offer advice to a patient on her cheeky transformation.</desc>
+    <sub-title>All Twerk and No Play</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-ncis-fast" start="20270102115157 +0000" stop="20270102123957 +0000">
     <title>Love Hurts</title>
@@ -40275,12 +40060,12 @@ down.</desc>
     <sub-title>Chasing Ghosts</sub-title>
     <category>CRIME/LAW &amp; ORDER SERIES</category>
   </programme>
-  <programme channel="mjh-cas39-fast" start="20270102104252 +0000" stop="20270102113552 +0000">
-    <title>Season 1 Episode 8</title>
-    <icon src="https://api.tvapi.com.au/images/TFAE01-008_medium.jpeg"/>
-    <desc>Motorbike racer John has been has a problem that makes him a "walking timebomb".</desc>
-    <sub-title>Season 1 Episode 8</sub-title>
-    <category>Science</category>
+  <programme channel="mjh-ncis-fast" start="20270102132840 +0000" stop="20270102141940 +0000">
+    <title>Left For Dead</title>
+    <icon src="https://api.tvapi.com.au/images/NCIS01-010_medium.jpeg"/>
+    <desc>A woman claws her way out of a shallow grave. She has no memory of her past, but she is certain that there is a bomb about to go off on a US Navy ship. While the rest of the team seeks the bomb, Kate</desc>
+    <sub-title>Left For Dead</sub-title>
+    <category>CRIME/LAW &amp; ORDER SERIES</category>
   </programme>
   <programme channel="mjh-cas39-fast" start="20270102113648 +0000" stop="20270102123048 +0000">
     <title>Season 1 Episode 9</title>
@@ -40296,12 +40081,12 @@ down.</desc>
     <sub-title>Season 2 Episode 7</sub-title>
     <category>Science</category>
   </programme>
-  <programme channel="mjh-aussietreasurehunters-fast" start="20270102104114 +0000" stop="20270102113214 +0000">
-    <title>Season 1 Episode 8</title>
-    <icon src="https://api.tvapi.com.au/images/AUGH01-008_medium.jpeg"/>
-    <desc>In the final week of gold season, the Dirt Dogs gamble big to hit their tally. Kellie and Henri mount a last-chance hunt for big nuggets, and the Gold Gypsies pursue their goal.</desc>
-    <sub-title>Season 1 Episode 8</sub-title>
-    <category>Other Light Entertainment</category>
+  <programme channel="mjh-cas39-fast" start="20270102132659 +0000" stop="20270102142259 +0000">
+    <title>Season 2 Episode 8</title>
+    <icon src="https://api.tvapi.com.au/images/TFAE02-008_medium.jpeg"/>
+    <desc>A powerful and poignant episode focusing on mothers and daughters, and coming to terms with mortality.</desc>
+    <sub-title>Season 2 Episode 8</sub-title>
+    <category>Science</category>
   </programme>
   <programme channel="mjh-aussietreasurehunters-fast" start="20270102113223 +0000" stop="20270102122323 +0000">
     <title>Diggers, Dingoes &amp; Debt</title>
@@ -40317,19 +40102,12 @@ down.</desc>
     <sub-title>Hour Of Need</sub-title>
     <category>OTHER LIGHT ENTERTAINMENT</category>
   </programme>
-  <programme channel="mjh-cas41-fast" start="20270102111135 +0000" stop="20270102113435 +0000">
-    <title>Bondi Rescue</title>
-    <icon src="https://api.tvapi.com.au/images/BONR12-012_medium.jpeg"/>
-    <desc>Lifeguards must draw on every ounce of themselves to get a man and woman back to shore and resuscitated. As well as being unconscious, the pair are from the same family.</desc>
-    <sub-title>Season 12 Episode 12</sub-title>
-    <category>REALITY SERIES</category>
-  </programme>
-  <programme channel="mjh-cas41-fast" start="20270102113435 +0000" stop="20270102115935 +0000">
-    <title>Bondi Rescue</title>
-    <icon src="https://api.tvapi.com.au/images/BONR12-013_medium.jpeg"/>
-    <desc>The lifeguard service is dealing with the worst tragedy in decades.</desc>
-    <sub-title>Season 12 Episode 13</sub-title>
-    <category>REALITY SERIES</category>
+  <programme channel="mjh-aussietreasurehunters-fast" start="20270102131542 +0000" stop="20270102141242 +0000">
+    <title>Exploration</title>
+    <icon src="https://api.tvapi.com.au/images/GHDU01-003_medium.jpeg"/>
+    <desc>Rowan drills up a lot more than he bargained for. Anthony and Jodie Mifsud desperately try to join tunnels while Old Timers Ray and Paul realise too late, an old mine hides a deadly secret.</desc>
+    <sub-title>Exploration</sub-title>
+    <category>OTHER LIGHT ENTERTAINMENT</category>
   </programme>
   <programme channel="mjh-cas41-fast" start="20270102115955 +0000" stop="20270102122355 +0000">
     <title>Bondi Rescue</title>
@@ -40338,11 +40116,19 @@ down.</desc>
     <sub-title>Season 13 Episode 10</sub-title>
     <category>REALITY SERIES</category>
   </programme>
-  <programme channel="mjh-10-christmasmovies" start="20270102095400 +0000" stop="20270102113400 +0000">
-    <title>Spotlight on Christmas</title>
-    <desc>Dumped before Christmas, famous Hollywood actress Olivia secretly returns to her hometown to eat cookies and avoid the press. Instead, she has to step up to take the starring role in her own life.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/08/26/13b1767a043884963eb2926140302984-1455113.jpg"/>
-    <category>Movies</category>
+  <programme channel="mjh-cas41-fast" start="20270102122402 +0000" stop="20270102124702 +0000">
+    <title>Bondi Rescue</title>
+    <icon src="https://api.tvapi.com.au/images/BONR14-010_medium.jpeg"/>
+    <desc>When a lifeless swimmer is dragged from the water, lifeguards can't work out how this happened between the flags?</desc>
+    <sub-title>Season 14 Episode 10</sub-title>
+    <category>REALITY SERIES</category>
+  </programme>
+  <programme channel="mjh-cas41-fast" start="20270102124731 +0000" stop="20270102131331 +0000">
+    <title>Bondi Rescue</title>
+    <icon src="https://api.tvapi.com.au/images/BONR15-010_medium.jpeg"/>
+    <desc>Another Bondi summer ends, but in a way no one could ever have imagined.</desc>
+    <sub-title>Season 15 Episode 10</sub-title>
+    <category>REALITY SERIES</category>
   </programme>
   <programme channel="mjh-10-christmasmovies" start="20270102113442 +0000" stop="20270102131342 +0000">
     <title>The Christmas Chalet</title>
@@ -40661,12 +40447,6 @@ down.</desc>
     <desc>Allie, has to accept a job with the Santa Squad to help a wealthy widower and his two precious daughters rediscover the magic of Christmas. Allie is lifting the Holiday spirits of the family.</desc>
     <icon src="https://10.com.au/ip/s3/2026/08/31/1d0a9b72e0729e3dc63bff7177211afd-1456003.jpg"/>
     <category>Movies</category>
-  </programme>
-  <programme channel="mjh-10-masterchef" start="20270102104300 +0000" stop="20270102114700 +0000">
-    <title>MasterChef Australia AU S9 Ep. 37</title>
-    <desc>Contestants split into pairs have 75 minutes to cook one main and one dessert that must incorporate the element of earth. The least impressive team will then need to cook off to avoid elimination.</desc>
-    <icon src="https://10.com.au/ip/s3/2022/11/01/01de95b77e832cf601a9369051802e2f-1193111.jpg"/>
-    <category>Reality</category>
   </programme>
   <programme channel="mjh-10-masterchef" start="20270102114700 +0000" stop="20270102125400 +0000">
     <title>MasterChef Australia AU S9 Ep. 38</title>
@@ -41075,18 +40855,6 @@ down.</desc>
     <desc>Benjamin Cooper, Executive Chef of Chin Chin Melbourne sets tonight's pressure test where contestants must recreate his jungle curry with rice and roti... without a recipe.</desc>
     <icon src="https://10.com.au/ip/s3/2022/11/01/01de95b77e832cf601a9369051802e2f-1193111.jpg"/>
     <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-historyandwarfare" start="20270102105400 +0000" stop="20270102112200 +0000">
-    <title>The Assyrians - Masters of War</title>
-    <desc>The Assyrians conquered an empire, plundered Babylon, and enslaved the tribes of Israel.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/03/17/7f1b8bfdfdb1e8927d6436aed10c155c-1419386.jpg"/>
-    <category>documentary</category>
-  </programme>
-  <programme channel="mjh-10-historyandwarfare" start="20270102112200 +0000" stop="20270102115400 +0000">
-    <title>The Celts</title>
-    <desc>The Celts were as wild as the hills they emerged from – so frightening that foes would turn and run from them.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/03/17/7f1b8bfdfdb1e8927d6436aed10c155c-1419386.jpg"/>
-    <category>documentary</category>
   </programme>
   <programme channel="mjh-10-historyandwarfare" start="20270102115400 +0000" stop="20270102122500 +0000">
     <title>The Normans</title>
@@ -41814,12 +41582,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/11/18/bd799259faa0f270404f2f1e6ed4bac5-1473426.jpg"/>
     <category>Documentary</category>
   </programme>
-  <programme channel="mjh-10-ghosthunters" start="20270102102900 +0000" stop="20270102112300 +0000">
-    <title>Ghost Hunters S4 Ep. 22</title>
-    <desc>Despite mysterious and unnerving warnings from locals, the Ghost Hunters face their fears and stay on mission: to help people confront terrifying paranormal encounters that have shaken them to their core.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/09/30/f95cdb23b814f197d1e681c624739bf8-1464887.jpg"/>
-    <category>Reality</category>
-  </programme>
   <programme channel="mjh-10-ghosthunters" start="20270102112300 +0000" stop="20270102121700 +0000">
     <title>Ghost Hunters S6 Ep. 7</title>
     <desc>On this episode of Ghost Hunters,TAPS has been called to the Grzelak house in Massachusetts where they have been experiencing paranormal activity since the day they moved in 30 years ago.</desc>
@@ -42382,12 +42144,6 @@ down.</desc>
     <title>Ghost Hunters S4 Ep. 25</title>
     <desc>Despite mysterious and unnerving warnings from locals, the Ghost Hunters face their fears and stay on mission: to help people confront terrifying paranormal encounters that have shaken them to their core.</desc>
     <icon src="https://10.com.au/ip/s3/2026/09/30/f95cdb23b814f197d1e681c624739bf8-1464887.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-true-stories" start="20270102110500 +0000" stop="20270102115400 +0000">
-    <title>Vanity Fair Confidential AU S3 Ep. 2</title>
-    <desc>In 1980, a brutal serial killer abducts women from downtown Los Angeles and dumps their bodies in bizarre places. When an unidentified caller telephones police, they must decipher fact from fiction.</desc>
-    <icon src="https://10.com.au/ip/s3/2022/11/01/b561f7548e19bdec16f146866198f739-1193103.jpg"/>
     <category>Reality</category>
   </programme>
   <programme channel="mjh-10-true-stories" start="20270102115400 +0000" stop="20270102124800 +0000">
@@ -43073,18 +42829,6 @@ down.</desc>
     <desc>Aspiring actress Vicki Morgan is bludgeoned to death with a baseball bat by her roommate. After he confesses to the cops, it seems like an open and shut case. But things quickly take a turn.</desc>
     <icon src="https://10.com.au/ip/s3/2022/11/01/b561f7548e19bdec16f146866198f739-1193103.jpg"/>
     <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-sitcomcentral" start="20270102105800 +0000" stop="20270102112600 +0000">
-    <title>Man With A Plan S4 Ep. 7</title>
-    <desc>Adam discovers someone is sneaking his boat out at night, and he assumes the culprits are Don and Joe; after Andi makes Kate get a job at the mall, Kate decides she no longer wants to go to college.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/12/15/1549970c2d2a27ae1802210be2dddff4-1478166.jpg"/>
-    <category>Comedy</category>
-  </programme>
-  <programme channel="mjh-10-sitcomcentral" start="20270102112600 +0000" stop="20270102115200 +0000">
-    <title>Man With A Plan S4 Ep. 8</title>
-    <desc>When Adam and Don disagree about a new house to flip for their construction business, their bickering reveals bigger issues in their relationship; Andi goes to great lengths to throw the perfect birthday party for Bev.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/12/15/1549970c2d2a27ae1802210be2dddff4-1478166.jpg"/>
-    <category>Comedy</category>
   </programme>
   <programme channel="mjh-10-sitcomcentral" start="20270102115200 +0000" stop="20270102122000 +0000">
     <title>Man With A Plan S4 Ep. 9</title>
@@ -44196,12 +43940,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/12/15/1549970c2d2a27ae1802210be2dddff4-1478166.jpg"/>
     <category>Comedy</category>
   </programme>
-  <programme channel="mjh-10-grahamnorton" start="20270102105600 +0000" stop="20270102113500 +0000">
-    <title>Series 14 Ep 18 with Jamie Dornan</title>
-    <desc>With Ant and Dec, Naomi Campbell, Jamie Dornan, Aaron Paul and Ellie Goulding.</desc>
-    <icon src="https://10.com.au/ip/s3/2023/07/12/cd0031efeaeac133b63775ab1eae2fb6-1248624.jpg"/>
-    <category>Entertainment</category>
-  </programme>
   <programme channel="mjh-10-grahamnorton" start="20270102113500 +0000" stop="20270102121700 +0000">
     <title>Series 14 Ep 4 with Dame Judi Dench</title>
     <desc>Graham talks to Sir Elton John, Dame Judi Dench, Jeremy Paxman and John Bishop.</desc>
@@ -44998,12 +44736,6 @@ down.</desc>
     <title>Series 19 Ep 4 with Meryl Streep</title>
     <desc>Graham is joined on his heroic sofa with a variety of guests.</desc>
     <icon src="https://10.com.au/ip/s3/2023/07/12/cd0031efeaeac133b63775ab1eae2fb6-1248624.jpg"/>
-    <category>Entertainment</category>
-  </programme>
-  <programme channel="mjh-10-eightoutof10cats" start="20270102105600 +0000" stop="20270102112400 +0000">
-    <title>Episode 6</title>
-    <desc>Jimmy Carr hosts a brand new series of comedy panel show discussing the nation’s most popular talking points.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/11/18/57823d6be12a0671116b290ff86ea2e0-1350728.jpg"/>
     <category>Entertainment</category>
   </programme>
   <programme channel="mjh-10-eightoutof10cats" start="20270102112400 +0000" stop="20270102121000 +0000">
@@ -45977,24 +45709,6 @@ down.</desc>
     <desc>8 Out of 10 Cats is a weekly, panel show based around a series of opinion poll surveys carried out in Britain.</desc>
     <icon src="https://10.com.au/ip/s3/2024/11/18/57823d6be12a0671116b290ff86ea2e0-1350728.jpg"/>
     <category>Entertainment</category>
-  </programme>
-  <programme channel="mjh-10-mtvridiculousness" start="20270102104500 +0000" stop="20270102111200 +0000">
-    <title>Ridiculousness S8 Ep. 812</title>
-    <desc>On an all-new episode of Ridiculousness, Rob, Chanel and Sterling spot some "Man Dolphins", hit some red "Bullseyes" and get wet in the category "Dammmmp Daniel."</desc>
-    <icon src="https://10.com.au/ip/s3/2026/10/29/21898575549f21671d4d388d31daabf1-1469837.jpg"/>
-    <category>Comedy</category>
-  </programme>
-  <programme channel="mjh-10-mtvridiculousness" start="20270102111200 +0000" stop="20270102113800 +0000">
-    <title>Ridiculousness S10 Ep. 11</title>
-    <desc>On an all-new special episode of Ridiculousness, Rob, Steelo, and Chanel celebrate the holiday season by fighting through BLACK AND BLUE FRIDAY, GETTIN' UGLY with Christmas sweaters, and spinning some HUMAN DREIDELS.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/10/29/21898575549f21671d4d388d31daabf1-1469837.jpg"/>
-    <category>Comedy</category>
-  </programme>
-  <programme channel="mjh-10-mtvridiculousness" start="20270102113800 +0000" stop="20270102120400 +0000">
-    <title>Ridiculousness S8 Ep. 809</title>
-    <desc>On an all-new episode of Ridiculousness, Rob, Chanel and Steelo fly solo as they learn how dangerous it is to be born with "Turtle Blood", get in shape with "Beast 90x" and learn the advantages to being 100% "Prank Proof".</desc>
-    <icon src="https://10.com.au/ip/s3/2026/10/29/21898575549f21671d4d388d31daabf1-1469837.jpg"/>
-    <category>Comedy</category>
   </programme>
   <programme channel="mjh-10-mtvridiculousness" start="20270102120400 +0000" stop="20270102123100 +0000">
     <title>Ridiculousness S9 Ep. 16</title>
@@ -47136,12 +46850,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/10/29/21898575549f21671d4d388d31daabf1-1469837.jpg"/>
     <category>Comedy</category>
   </programme>
-  <programme channel="mjh-10-haveyoubeenpayingattention" start="20270102103200 +0000" stop="20270102112500 +0000">
-    <title>Have You Been Paying Attention? S2 Ep. 1</title>
-    <desc>Original Air Date: 11 May 2015. Hosted by Tom Gleisner, Have You Been Paying Attention? is a fast-paced and irreverent look at the news with five comedians competing to see who can remember the most about the events of the week.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/12/17/51eee9044f1a5614cd0d03767adf2e65-1356260.jpg"/>
-    <category>Game Show</category>
-  </programme>
   <programme channel="mjh-10-haveyoubeenpayingattention" start="20270102112500 +0000" stop="20270102121800 +0000">
     <title>Have You Been Paying Attention? S4 Ep. 13</title>
     <desc>Original Air Date: 1 August 2016. Tom Gleisner quizzes Ed Kavalee, Sam Pang, Jane Kennedy, Cal Wilson &amp; Peter Helliar to see who can remember the most about the events of the week. Guest quizmaster Elena Duggan, Winner of MasterChef.</desc>
@@ -47759,12 +47467,6 @@ down.</desc>
     <desc>Original Air Date: 22 May 2017. Tom Gleisner quizzes Ed Kavalee, Abby Coleman, Peter Helliar, Fifi Box &amp; Sam Pang to see who can remember the most about the events of the week. Special guest quizmaster: Myf Warhurst &amp; Sheppard.</desc>
     <icon src="https://10.com.au/ip/s3/2024/12/17/51eee9044f1a5614cd0d03767adf2e65-1356260.jpg"/>
     <category>Game Show</category>
-  </programme>
-  <programme channel="mjh-10-cheapseats" start="20270102105500 +0000" stop="20270102114900 +0000">
-    <title>The Cheap Seats S3 Ep. 7</title>
-    <desc>Taking a fun look at the week that was are The Cheap Seats hosts Melanie Bracewell and Tim McDonald. Joining in on the action are Mel Tracina, Georgie Tunny and comedian Natalie Tran.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/06/11/d5537455ec94f5a0ea2274dcee85f78a-1434271.jpg"/>
-    <category>Comedy</category>
   </programme>
   <programme channel="mjh-10-cheapseats" start="20270102114900 +0000" stop="20270102124000 +0000">
     <title>The Cheap Seats S3 Ep. 8</title>
@@ -48874,18 +48576,6 @@ down.</desc>
     <title>Thank God You're Here S5 Ep. 4</title>
     <desc>TV Host and radio legend, Hamish Blake plus comedians Emma Holland, He Huang and Ross Noble step through the blue door on 'Thank God You're Here.'</desc>
     <icon src="https://10.com.au/ip/s3/2026/08/17/44633f531513ece8b873adece20ed9dd-1451504.jpg"/>
-    <category>Comedy</category>
-  </programme>
-  <programme channel="mjh-10-adultanimation" start="20270102105300 +0000" stop="20270102111600 +0000">
-    <title>The Ren &amp; Stimpy Show S5 Ep. 2</title>
-    <desc>Ren and Stimpy are snowed in. Stimpy amuses himself with watching dark TV, whistling in a bottle and other mundane activities. Ren and Stimpy are watching TV when they see the opening of a new jail.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/03/21/bb72d9b92968ecacd86162e456df0479-1304706.jpg"/>
-    <category>Children &amp; Family</category>
-  </programme>
-  <programme channel="mjh-10-adultanimation" start="20270102111600 +0000" stop="20270102114200 +0000">
-    <title>Drawn Together S3 Ep. 11</title>
-    <desc>Therapy unearths a repressed memory from Foxxy's past. Xandir gives Toot a makeover.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/07/01/8da744917fe67069faa0be06da438af5-1438797.jpg"/>
     <category>Comedy</category>
   </programme>
   <programme channel="mjh-10-adultanimation" start="20270102114200 +0000" stop="20270102120900 +0000">
@@ -50046,18 +49736,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/07/01/8da744917fe67069faa0be06da438af5-1438797.jpg"/>
     <category>Comedy</category>
   </programme>
-  <programme channel="mjh-10-becker" start="20270102105900 +0000" stop="20270102112700 +0000">
-    <title>Becker S3 Ep. 11</title>
-    <desc>John has anxiety issues over dating a younger woman and Reggie is getting threats from an ex-convict. (TV-PG)</desc>
-    <icon src="https://10.com.au/ip/s3/2026/10/27/88849ae2942d14d4b80977da12204544-1469445.jpg"/>
-    <category>Comedy</category>
-  </programme>
-  <programme channel="mjh-10-becker" start="20270102112700 +0000" stop="20270102115400 +0000">
-    <title>Becker S3 Ep. 12</title>
-    <desc>John inherits an urn with one of his old patients, Harry in it.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/10/27/88849ae2942d14d4b80977da12204544-1469445.jpg"/>
-    <category>Comedy</category>
-  </programme>
   <programme channel="mjh-10-becker" start="20270102115400 +0000" stop="20270102122200 +0000">
     <title>Becker S3 Ep. 13</title>
     <desc>John Becker goes on a cruise and Jake dates a supermodel. (TV-PG)</desc>
@@ -51150,12 +50828,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/10/27/88849ae2942d14d4b80977da12204544-1469445.jpg"/>
     <category>Comedy</category>
   </programme>
-  <programme channel="mjh-10-aussiedramapopup" start="20270102102900 +0000" stop="20270102112300 +0000">
-    <title>Rush S2 Ep. 10</title>
-    <desc>Michael puts his life in danger when he goes against protocol taking on a group of robbers single-handedly.</desc>
-    <icon src="https://10.com.au/ip/s3/2022/12/01/aa94125fda9ff3c8f640172c6e6ddda7-1202272.jpg"/>
-    <category>Drama</category>
-  </programme>
   <programme channel="mjh-10-aussiedramapopup" start="20270102112300 +0000" stop="20270102121700 +0000">
     <title>Rush S2 Ep. 11</title>
     <desc>Josh is caught in the middle of a war between an ex-SAS solider and a Major Crime investigation.</desc>
@@ -51718,12 +51390,6 @@ down.</desc>
     <title>Rush S4 Ep. 10</title>
     <desc>The team pursue the man they believe is responsible for Michael's death and Josh's disappearance. But the closer they get to him, the quicker he slips away.</desc>
     <icon src="https://10.com.au/ip/s3/2026/05/11/cfbd8d99d1b7494dd3ec3a9413efb26c-1428604.jpg"/>
-    <category>Drama</category>
-  </programme>
-  <programme channel="mjh-10-rookieblue" start="20270102111000 +0000" stop="20270102115900 +0000">
-    <title>What I Lost</title>
-    <desc>When Chris returns for a visit, his reunion takes a shocking turn when his son, Christian, is abducted.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/02/01/c33018a0f675a2936ed36c98cd534cd0-1408364.jpg"/>
     <category>Drama</category>
   </programme>
   <programme channel="mjh-10-rookieblue" start="20270102115900 +0000" stop="20270102124800 +0000">
@@ -52458,12 +52124,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/02/01/c33018a0f675a2936ed36c98cd534cd0-1408364.jpg"/>
     <category>Drama</category>
   </programme>
-  <programme channel="mjh-10-heartland" start="20270102110000 +0000" stop="20270102113600 +0000">
-    <title>Change of Course</title>
-    <desc>When Georgie unexpectedly struggles with a new challenge, Amy steps in to help her unearth the cause.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/02/01/63ae1f9371d0f91c103f083c0c9420e4-1408385.jpg"/>
-    <category>Drama</category>
-  </programme>
   <programme channel="mjh-10-heartland" start="20270102113600 +0000" stop="20270102122600 +0000">
     <title>Sound of Silence</title>
     <desc>After tragedy strikes, Amy and Georgie work together to help Tim’s traumatized barrel-racing horse.</desc>
@@ -53166,18 +52826,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/02/01/63ae1f9371d0f91c103f083c0c9420e4-1408385.jpg"/>
     <category>Drama</category>
   </programme>
-  <programme channel="mjh-10-prisoner-cell-block-h" start="20270102102300 +0000" stop="20270102111300 +0000">
-    <title>Prisoner Cell Block H S3 Ep. 3</title>
-    <desc>Gillespie attempts to introduce blanket censorship as unrest mounts within the prison.</desc>
-    <icon src="https://10.com.au/ip/s3/2022/09/26/2cee9b204610211397e5062a657175af-1182445.jpg"/>
-    <category>Drama</category>
-  </programme>
-  <programme channel="mjh-10-prisoner-cell-block-h" start="20270102111300 +0000" stop="20270102120500 +0000">
-    <title>Prisoner Cell Block H S3 Ep. 4</title>
-    <desc>Vera performs external heart massage on Lizzie. Judy meets Wally's daughter.</desc>
-    <icon src="https://10.com.au/ip/s3/2022/09/26/2cee9b204610211397e5062a657175af-1182445.jpg"/>
-    <category>Drama</category>
-  </programme>
   <programme channel="mjh-10-prisoner-cell-block-h" start="20270102120500 +0000" stop="20270102125700 +0000">
     <title>Prisoner Cell Block H S3 Ep. 5</title>
     <desc>Doreen goes to trial. Judy flees after the police arrest Wally for harbouring her.</desc>
@@ -53772,12 +53420,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2022/09/26/2cee9b204610211397e5062a657175af-1182445.jpg"/>
     <category>Drama</category>
   </programme>
-  <programme channel="mjh-10-diagnosismurder" start="20270102102800 +0000" stop="20270102112200 +0000">
-    <title>Diagnosis Murder S4 Ep. 9</title>
-    <desc>Dr. Sloan finds a murder victim among the trauma patients from a major bus accident.</desc>
-    <icon src="https://10.com.au/ip/s3/2023/06/28/8563376fb4cd0536991f161301457000-1246006.jpg"/>
-    <category>Drama</category>
-  </programme>
   <programme channel="mjh-10-diagnosismurder" start="20270102112200 +0000" stop="20270102121600 +0000">
     <title>Diagnosis Murder S4 Ep. 10</title>
     <desc>A senator's drug-addicted daughter is killed during an altercation with her father, but a senior aide covers up the incident as an overdose.</desc>
@@ -54341,12 +53983,6 @@ down.</desc>
     <desc>Three months after the execution of Lewis Sweeney, explosions are still rocking the LA area every four days. The unpopular Dr. Sloan continues his efforts to nail Carter Sweeney for the bombings.</desc>
     <icon src="https://10.com.au/ip/s3/2023/06/28/8563376fb4cd0536991f161301457000-1246006.jpg"/>
     <category>Drama</category>
-  </programme>
-  <programme channel="mjh-10-dallascheerleaders" start="20270102110700 +0000" stop="20270102115700 +0000">
-    <title>Dallas Cowboys Cheerleaders: Making the Team S7 Ep. 706</title>
-    <desc>Week 7 of training camp begins with a rehearsal on the field at Cowboys Stadium.  Kelli and Judy are ready to make final cuts and tonight's rehearsal could determine who makes the squad.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/05/14/8fe696c3b6cd24d5e5acc4136d009f55-1429764.jpg"/>
-    <category>Reality</category>
   </programme>
   <programme channel="mjh-10-dallascheerleaders" start="20270102115700 +0000" stop="20270102124500 +0000">
     <title>Dallas Cowboys Cheerleaders: Making the Team S7 Ep. 707</title>
@@ -55092,18 +54728,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/05/14/8fe696c3b6cd24d5e5acc4136d009f55-1429764.jpg"/>
     <category>Reality</category>
   </programme>
-  <programme channel="mjh-10-nexttopmodel" start="20270102102400 +0000" stop="20270102111300 +0000">
-    <title>America's Next Top Model S3 Ep. 2</title>
-    <desc>The new model wannabes are whisked away to Jamaica for a sexy swimsuit shoot.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/08/04/78dbc11f199531c6a2fbee2ecedd4735-1448046.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-nexttopmodel" start="20270102111300 +0000" stop="20270102120100 +0000">
-    <title>America's Next Top Model S3 Ep. 3</title>
-    <desc>One of the models confides to another about her eating disorder only to have that trust broken and her secret shared.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/08/04/78dbc11f199531c6a2fbee2ecedd4735-1448046.jpg"/>
-    <category>Reality</category>
-  </programme>
   <programme channel="mjh-10-nexttopmodel" start="20270102120100 +0000" stop="20270102125000 +0000">
     <title>America's Next Top Model S3 Ep. 4</title>
     <desc>The competition heats up and tensions flare as one model sets a trap for another and jealousy boils over into conflict.</desc>
@@ -55649,12 +55273,6 @@ down.</desc>
     <desc>Australia's Next Top Model chronicles the transformation of everyday young women into potentially fierce supermodels. The participants live together and compete for a multi-faceted Grand Prize package</desc>
     <icon src="https://10.com.au/ip/s3/2026/08/04/78dbc11f199531c6a2fbee2ecedd4735-1448046.jpg"/>
     <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-projectrunway" start="20270102102200 +0000" stop="20270102111500 +0000">
-    <title>Project Runway</title>
-    <desc>In the Unconventional Materials Challenge the designers must use newspaper to create their garments.</desc>
-    <icon src="https://10.com.au/ip/s3/2025/03/18/a5a9766d0a7e71e15866803175d539f5-1369330.jpg"/>
-    <category>Unscripted Competition</category>
   </programme>
   <programme channel="mjh-10-projectrunway" start="20270102111500 +0000" stop="20270102120800 +0000">
     <title>Project Runway</title>
@@ -56328,12 +55946,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2025/03/18/a5a9766d0a7e71e15866803175d539f5-1369330.jpg"/>
     <category>Unscripted Competition</category>
   </programme>
-  <programme channel="mjh-10-world-of-survivor" start="20270102102000 +0000" stop="20270102114300 +0000">
-    <title>Australian Survivor S5 Ep. 13</title>
-    <desc>With one Tribe member knowing their name is on the parchment to be eliminated, a scramble ensues. Will friends suddenly become enemies?</desc>
-    <icon src="https://10.com.au/ip/s3/2026/12/16/6836a686f04029d8635f42ae9e763f6a-1478604.jpg"/>
-    <category>Reality</category>
-  </programme>
   <programme channel="mjh-10-world-of-survivor" start="20270102114339 +0000" stop="20270102131039 +0000">
     <title>Australian Survivor S5 Ep. 14</title>
     <desc>It's day 29 in Savusavu and the vibe amongst both Tribes is merge is imminent.</desc>
@@ -56710,12 +56322,6 @@ down.</desc>
     <title>Australian Survivor S8 Ep. 3</title>
     <desc>Following a heated Reward Challenge, a secret night mission causes one tribe to question one of their own. With another Tribal Council looming, players must think quick in order to keep in the game.</desc>
     <icon src="https://10.com.au/ip/s3/2022/11/21/fec1541e9372bee4f065bad596c11d4b-1199177.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-mtv-the-shores" start="20270102110900 +0000" stop="20270102115800 +0000">
-    <title>Jersey Shore S2 Ep. 204</title>
-    <desc>Ron's bad behaviour puts Snooki, Angelina and JWOWW in a tough spot. Together the girls decide to write an 'anonymous' letter to Sammi and finally reveal the entire truth. (S2, ep4)</desc>
-    <icon src="https://10.com.au/ip/s3/2026/07/03/21308a94eefca9089942eda3bd7d3a59-1439563.jpg"/>
     <category>Reality</category>
   </programme>
   <programme channel="mjh-10-mtv-the-shores" start="20270102115800 +0000" stop="20270102124600 +0000">
@@ -57328,18 +56934,6 @@ down.</desc>
     <title>Jersey Shore S1 Ep. 102</title>
     <desc>Feeling like an outcast, Snooki tells the others that she's leaving the Shore. The roommates' first club night out gets flirty. Mike and Sammy's situation turns into a love triangle. (S1, ep2)</desc>
     <icon src="https://10.com.au/ip/s3/2026/07/03/21308a94eefca9089942eda3bd7d3a59-1439563.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-judge-judy" start="20270102110000 +0000" stop="20270102112800 +0000">
-    <title>Judge Judy S3 Ep. 100</title>
-    <desc>Welcome to the court room of Judge Judith Sheindlin, the cases are real, the people are real and the rulings are final.</desc>
-    <icon src="https://10.com.au/ip/s3/2023/06/28/53a2ace6cabefb81a526c966cbb0a77b-1245994.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-judge-judy" start="20270102112800 +0000" stop="20270102115600 +0000">
-    <title>Judge Judy S3 Ep. 101</title>
-    <desc>Welcome to the court room of Judge Judith Sheindlin, the cases are real, the people are real and the rulings are final.</desc>
-    <icon src="https://10.com.au/ip/s3/2023/06/28/53a2ace6cabefb81a526c966cbb0a77b-1245994.jpg"/>
     <category>Reality</category>
   </programme>
   <programme channel="mjh-10-judge-judy" start="20270102115600 +0000" stop="20270102122400 +0000">
@@ -58420,24 +58014,6 @@ down.</desc>
     <title>Judge Judy S3 Ep. 143</title>
     <desc>Welcome to the court room of Judge Judith Sheindlin, the cases are real, the people are real and the rulings are final.</desc>
     <icon src="https://10.com.au/ip/s3/2023/06/28/53a2ace6cabefb81a526c966cbb0a77b-1245994.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-hardcorepawn" start="20270102104900 +0000" stop="20270102111300 +0000">
-    <title>Vintage Victory</title>
-    <desc>Meet the Gold family, owners of Detroit’s biggest pawn shop</desc>
-    <icon src="https://10.com.au/ip/s3/2025/03/03/2765a24995009f1526b060e0a1e9355b-1366512.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-hardcorepawn" start="20270102111300 +0000" stop="20270102113900 +0000">
-    <title>Junkyard Intervention</title>
-    <desc>Seth decides to orders a dumpster to get rid of the junk behind his father’s back.</desc>
-    <icon src="https://10.com.au/ip/s3/2025/03/03/2765a24995009f1526b060e0a1e9355b-1366512.jpg"/>
-    <category>Reality</category>
-  </programme>
-  <programme channel="mjh-10-hardcorepawn" start="20270102113900 +0000" stop="20270102120400 +0000">
-    <title>Motor City Dream Cruise</title>
-    <desc>Meet the Gold family, owners of Detroit’s biggest pawn shop</desc>
-    <icon src="https://10.com.au/ip/s3/2025/03/03/2765a24995009f1526b060e0a1e9355b-1366512.jpg"/>
     <category>Reality</category>
   </programme>
   <programme channel="mjh-10-hardcorepawn" start="20270102120447 +0000" stop="20270102130047 +0000">
@@ -59718,12 +59294,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2025/03/03/2765a24995009f1526b060e0a1e9355b-1366512.jpg"/>
     <category>Reality</category>
   </programme>
-  <programme channel="mjh-10-wicked-tuna" start="20270102110000 +0000" stop="20270102115100 +0000">
-    <title>Wicked Tuna</title>
-    <desc>Tuna.com continues its winning streak, catching two fish in one day while the rest of the fleet struggles.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/08/12/060a15f0fdb1b9a0dcab6fb5cde23c35-1449958.jpg"/>
-    <category>Adventure</category>
-  </programme>
   <programme channel="mjh-10-wicked-tuna" start="20270102115100 +0000" stop="20270102124600 +0000">
     <title>Wicked Tuna</title>
     <desc>Meet Kevin and the Christina, a boat that snags an 1,100-pound "monstah" right out of the gate.</desc>
@@ -60378,12 +59948,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/08/12/060a15f0fdb1b9a0dcab6fb5cde23c35-1449958.jpg"/>
     <category>Adventure</category>
   </programme>
-  <programme channel="mjh-10-embarrassing-bodies" start="20270102104100 +0000" stop="20270102113300 +0000">
-    <title>Embarrassing Bodies S4 Ep. 18</title>
-    <desc>The unshockeable Embarrassing Doctors are ready to treat more brave souls in the clinic, and tonight, the first patient in is Michelle, who can't go for a poo without using her fingers to ease it out.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/11/04/81a3b6f910afdb1c0f39f55a923749e7-1470855.jpg"/>
-    <category>Lifestyle</category>
-  </programme>
   <programme channel="mjh-10-embarrassing-bodies" start="20270102113300 +0000" stop="20270102122600 +0000">
     <title>Embarrassing Bodies S7 Ep. 10</title>
     <desc>1 in 10 men will have a problem with their pride and joy, but nearly 20% are too embarrassed to see their GP, so our doctors unveil their top tips for keeping your penis tip top.</desc>
@@ -60965,12 +60529,6 @@ down.</desc>
     <desc>In the clinic tonight, Dr Christian looks after a man who can't get an erection, while Dr Pixie helps a teenager embark on astonishing facial surgery to finish correcting her cleft lip and palate.</desc>
     <icon src="https://10.com.au/ip/s3/2026/11/04/81a3b6f910afdb1c0f39f55a923749e7-1470855.jpg"/>
     <category>Lifestyle</category>
-  </programme>
-  <programme channel="mjh-10-highwaythruhell" start="20270102102500 +0000" stop="20270102112100 +0000">
-    <title>Guardian angel</title>
-    <desc>A massive multiple-semi crash in a tunnel forces the Coxon crew to clear a big mess in a tight space.</desc>
-    <icon src="https://10.com.au/ip/s3/2025/06/19/f6196850273e29c1f4caf32d7e3bbaa7-1383808.jpg"/>
-    <category>Factual</category>
   </programme>
   <programme channel="mjh-10-highwaythruhell" start="20270102112100 +0000" stop="20270102121700 +0000">
     <title>Skyway Thru Hell</title>
@@ -61608,18 +61166,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2025/06/19/f6196850273e29c1f4caf32d7e3bbaa7-1383808.jpg"/>
     <category>Factual</category>
   </programme>
-  <programme channel="mjh-10-cops" start="20270102110800 +0000" stop="20270102113100 +0000">
-    <title>Cops S29 Ep. 2915</title>
-    <desc>Emotions run high when a dispute between siblings gets out of hand, a man struggles to keep his story straight with the police, and deputies investigate a domestic incident.</desc>
-    <icon src="https://10.com.au/ip/s3/2025/03/30/f6f2774cd277c50d5520bc0891f57b77-1371069.jpg"/>
-    <category>Crime</category>
-  </programme>
-  <programme channel="mjh-10-cops" start="20270102113100 +0000" stop="20270102115300 +0000">
-    <title>Cops S29 Ep. 2916</title>
-    <desc>The K-9 unit tracks down a man fleeing on foot, a father is left with no choice but to call the cops on his son, and a former gang member is found with a stolen firearm.</desc>
-    <icon src="https://10.com.au/ip/s3/2025/03/30/f6f2774cd277c50d5520bc0891f57b77-1371069.jpg"/>
-    <category>Crime</category>
-  </programme>
   <programme channel="mjh-10-cops" start="20270102115300 +0000" stop="20270102121600 +0000">
     <title>Cops S29 Ep. 2917</title>
     <desc>A deputy calls for backup when he's outnumbered, a former Marine damages his neighbors' property, and a husband and wife are separated after their vehicle is searched.</desc>
@@ -61721,12 +61267,6 @@ down.</desc>
     <desc>Suspected jewelry thieves attempt a daring escape during a pursuit, a man gives officers a challenge during his arrest, and a traffic stop puts a marriage in jeopardy.</desc>
     <icon src="https://10.com.au/ip/s3/2025/03/30/f6f2774cd277c50d5520bc0891f57b77-1371069.jpg"/>
     <category>Crime</category>
-  </programme>
-  <programme channel="mjh-10-medical-emergency" start="20270102110900 +0000" stop="20270102120200 +0000">
-    <title>24 Hours In A&amp;E S4 Ep. 10</title>
-    <desc>92-year-old Bill arrives at King's with breathing difficulties and a swollen leg. As he's treated, doctors suspect the shortness of breath and swelling could be due to a clot and send him for X-rays.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/10/13/c49034725496034464e6af455b5c6d35-1466687.jpg"/>
-    <category>Documentary</category>
   </programme>
   <programme channel="mjh-10-medical-emergency" start="20270102120200 +0000" stop="20270102125800 +0000">
     <title>999: What's Your Emergency? S3 Ep. 10</title>
@@ -62297,12 +61837,6 @@ down.</desc>
     <desc>Payton Rule, struggles with mysterious weakness, that could one day paralyze her. 39yr old Travis Walker develops a mysterious bump on his hand it turns infectious and takes him to the brink of death.</desc>
     <icon src="https://10.com.au/ip/s3/2026/06/11/cc9c925b904ee0f75c930f4e162cf0c1-1434328.jpg"/>
     <category>Documentary</category>
-  </programme>
-  <programme channel="mjh-10-deadlywomen" start="20270102110700 +0000" stop="20270102115900 +0000">
-    <title>Vengeance</title>
-    <desc>When love comes through the door, common sense often flies out the window.</desc>
-    <icon src="https://10.com.au/ip/s3/2025/06/19/855e9df02c618a6ec902916b6ab32042-1383810.jpg"/>
-    <category>Factual</category>
   </programme>
   <programme channel="mjh-10-deadlywomen" start="20270102115900 +0000" stop="20270102125300 +0000">
     <title>Dark Hearts</title>
@@ -62964,12 +62498,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2025/06/19/855e9df02c618a6ec902916b6ab32042-1383810.jpg"/>
     <category>Factual</category>
   </programme>
-  <programme channel="mjh-10-crime-time" start="20270102110400 +0000" stop="20270102120100 +0000">
-    <title>Real Prison Breaks S1 Ep. 3</title>
-    <desc>A prison nurse kills a guard to spring her inmate lover from jail plus great train robber Ronnie Bigg's daring escape and 10,000 days on the run.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/09/07/3966ca26b3738bd073601ff20ee3a792-1458430.jpg"/>
-    <category>Crime</category>
-  </programme>
   <programme channel="mjh-10-crime-time" start="20270102120111 +0000" stop="20270102125911 +0000">
     <title>Forensic Investigators S2 Ep. 1</title>
     <desc>In December 1994 Andrew Astbury’s body was found floating in Melbourne’s Yarra River. He was a hard working, reliable 25-year-old man from a good family.</desc>
@@ -63533,12 +63061,6 @@ down.</desc>
     <desc>Elite DEA agents hunt down the world's biggest heroin trafficker amidst the Taliban insurgency.</desc>
     <icon src="https://10.com.au/ip/s3/2026/11/10/705049353774a701a1e6c6e3e41a26d2-1471923.jpg"/>
     <category>Crime</category>
-  </programme>
-  <programme channel="mjh-10-forty-eight-hours" start="20270102105200 +0000" stop="20270102114000 +0000">
-    <title>48 Hours S24 Ep. 28</title>
-    <desc>A report on the mysterious 2009 death of world champion boxer Arturo Gatti. When Gatti was found dead in Brazil, police characterized the death as a homicide and arrested his wife.</desc>
-    <icon src="https://10.com.au/ip/s3/2023/06/28/1c9b66eb1635ce22bb0b0911aca7d386-1245998.jpg"/>
-    <category>Documentary</category>
   </programme>
   <programme channel="mjh-10-forty-eight-hours" start="20270102114000 +0000" stop="20270102122900 +0000">
     <title>48 Hours S23 Ep. 46</title>
@@ -64151,12 +63673,6 @@ down.</desc>
     <desc>A report on the cold cases of two young women, both new to the areas where they lived, who were both raped and murdered.</desc>
     <icon src="https://10.com.au/ip/s3/2023/06/28/1c9b66eb1635ce22bb0b0911aca7d386-1245998.jpg"/>
     <category>Documentary</category>
-  </programme>
-  <programme channel="mjh-10-haunt-tv" start="20270102104700 +0000" stop="20270102114100 +0000">
-    <title>Haunted Hospitals</title>
-    <desc>Beware of uninvited guests and uneasy presences in long-term care facilities.</desc>
-    <icon src="https://10.com.au/ip/s3/2023/07/12/e97eebb09ed68c68e3239bdf8aa68635-1248634.jpg"/>
-    <category>Horror</category>
   </programme>
   <programme channel="mjh-10-haunt-tv" start="20270102114100 +0000" stop="20270102123500 +0000">
     <title>Haunted Hospitals</title>
@@ -65022,12 +64538,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2023/07/12/e97eebb09ed68c68e3239bdf8aa68635-1248634.jpg"/>
     <category>Documentary</category>
   </programme>
-  <programme channel="mjh-10-jamieoliverchristmas" start="20270102110600 +0000" stop="20270102120200 +0000">
-    <title>Jamie Cooks Christmas S1 Ep. 1</title>
-    <desc>Jamie wants people to get the most out of their festive food! Jamie peps things up with a fusion of flavours from around the world that will make your Christmas go off with a bang.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/08/04/8e57308c38d0ca05197168a5b2e0a612-1448275.jpg"/>
-    <category>Lifestyle</category>
-  </programme>
   <programme channel="mjh-10-jamieoliverchristmas" start="20270102120200 +0000" stop="20270102125300 +0000">
     <title>Jamie and Jimmy's Festive Feast S1 Ep. 1</title>
     <desc>A special seasonal edition. Jamie and Jimmy are joined by actor Taron Egerton who attempts to cook Christmas dinner for the first time.</desc>
@@ -65572,12 +65082,6 @@ down.</desc>
     <title>Jamie’s Festive Feast S1 Ep. 1</title>
     <desc>The festive season is the perfect time to kick back, spend some quality time with family and friends, and cook up some amazing dishes. Jamie's Festive Feast offers up some top ideas for party meals.</desc>
     <icon src="https://10.com.au/ip/s3/2026/07/06/c8f060e9385cac0111eed6153beaeb2b-1439838.jpg"/>
-    <category>Lifestyle</category>
-  </programme>
-  <programme channel="mjh-10-jamieoliver" start="20270102110700 +0000" stop="20270102115900 +0000">
-    <title>Jamie &amp; Jimmy’s Food Fight Club S7 Ep. 12</title>
-    <desc>Jamie and Jimmy are joined by comedian Russell Howard, recreating an unusual Thai curry, the best meal Russell has ever had.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/06/25/24066b31f72dca902c9c1a20eb586573-1437926.jpg"/>
     <category>Lifestyle</category>
   </programme>
   <programme channel="mjh-10-jamieoliver" start="20270102115900 +0000" stop="20270102122900 +0000">
@@ -66185,18 +65689,6 @@ down.</desc>
     <desc>Jamie and Jimmy reopen their revamped Southend Pier cafe with special guest Mary Berry, serving nostalgic seafood dishes, sharing stories and taking on an RAF catering challenge.</desc>
     <icon src="https://10.com.au/ip/s3/2026/06/25/24066b31f72dca902c9c1a20eb586573-1437926.jpg"/>
     <category>Lifestyle</category>
-  </programme>
-  <programme channel="mjh-10-anthonybourdain" start="20270102103400 +0000" stop="20270102111900 +0000">
-    <title>Anthony Bourdain Parts Unknown S4 Ep. 6</title>
-    <desc>The Bronx is burning, became the defining image of New York City in the 70s. Politicians used it as a backdrop illustrate the dire situation in America’s cities while local officials let it burn</desc>
-    <icon src="https://10.com.au/ip/s3/2025/05/26/a12cf6e8bbfb77d749d4dbfc399357ec-1380499.jpg"/>
-    <category>Food &amp; Cooking</category>
-  </programme>
-  <programme channel="mjh-10-anthonybourdain" start="20270102111900 +0000" stop="20270102120300 +0000">
-    <title>Anthony Bourdain Parts Unknown S5 Ep. 8</title>
-    <desc>The first time Tony visited Beirut, it didn't end well. Now Tony is back in Beirut, where all the world’s troubles and all the world's good comes together to form a city like no other.</desc>
-    <icon src="https://10.com.au/ip/s3/2025/05/26/a12cf6e8bbfb77d749d4dbfc399357ec-1380499.jpg"/>
-    <category>Food &amp; Cooking</category>
   </programme>
   <programme channel="mjh-10-anthonybourdain" start="20270102120300 +0000" stop="20270102124800 +0000">
     <title>Anthony Bourdain Parts Unknown S5 Ep. 2</title>
@@ -66870,12 +66362,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2025/05/26/a12cf6e8bbfb77d749d4dbfc399357ec-1380499.jpg"/>
     <category>Food &amp; Cooking</category>
   </programme>
-  <programme channel="mjh-10-wildest" start="20270102105300 +0000" stop="20270102115100 +0000">
-    <title>Fantastic Frogs</title>
-    <desc>Follow frogs on their tough journey to breed in Cape Town’s shrinking wetlands.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/04/28/af554b8d0030c58514d0dfa91ae7f5b4-1424322.jpg"/>
-    <category>nature</category>
-  </programme>
   <programme channel="mjh-10-wildest" start="20270102115100 +0000" stop="20270102124900 +0000">
     <title>Elephant Story</title>
     <desc>Get an in-depth look into the lives of the most powerful land mammals on earth.</desc>
@@ -67547,12 +67033,6 @@ down.</desc>
     <desc>See Madagascar’s impressive chameleons, slithering snakes, and colourful frogs.</desc>
     <icon src="https://10.com.au/ip/s3/2026/04/28/af554b8d0030c58514d0dfa91ae7f5b4-1424322.jpg"/>
     <category>nature</category>
-  </programme>
-  <programme channel="mjh-10-shockwave" start="20270102101600 +0000" stop="20270102112000 +0000">
-    <title>The Great Wall of Japan</title>
-    <desc>Is Japan's 15-meter high, 500-kilometer long anti-tsunami wall worth the environmental and human impact?</desc>
-    <icon src="https://10.com.au/ip/s3/2026/03/31/e021f2d37c7623c47f84f5260c53c34d-1421435.jpg"/>
-    <category>documentary</category>
   </programme>
   <programme channel="mjh-10-shockwave" start="20270102112000 +0000" stop="20270102122200 +0000">
     <title>Dust Storm</title>
@@ -68796,18 +68276,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2022/12/05/5bd26e0c92585ac7c567821ac084fea7-1202913.jpg"/>
     <category>Action</category>
   </programme>
-  <programme channel="mjh-10-nick-jr" start="20270102110200 +0000" stop="20270102112600 +0000">
-    <title>Shimmer and Shine S1 Ep. 20</title>
-    <desc>It's time for Shimmer, Shine, and Leah to celebrate their Wishaversary! Shimmer and Shine made Leah the perfect gift: a bracelet with a magical touch. But Rocket gets a hold of Leah's bracelet and starts to float!</desc>
-    <icon src="https://10.com.au/ip/s3/2026/10/19/9e72ad631310acce4158eafa717c67f0-1467651.jpg"/>
-    <category>Kids</category>
-  </programme>
-  <programme channel="mjh-10-nick-jr" start="20270102112600 +0000" stop="20270102115600 +0000">
-    <title>Back at the Barnyard S2 Ep. 24</title>
-    <desc>Pig's mole subjects (from when he was Emperor of the Mole People for 45 minutes) have sought him out to return as their Emperor and defend them from Eric the Terrible, a verbally abusive worm.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/06/06/4a46a8bf06102d7e53b9fe5f42385336-1319007.jpg"/>
-    <category>Children &amp; Family</category>
-  </programme>
   <programme channel="mjh-10-nick-jr" start="20270102115600 +0000" stop="20270102122500 +0000">
     <title>Back at the Barnyard S1 Ep. 4</title>
     <desc>The animals accidentally get Mrs. Beady committed to a mental institution, which makes Otis happy until he hears what happens to people in those places. He vows to spring her, but when they're seen, she starts going crazy!</desc>
@@ -69922,18 +69390,6 @@ down.</desc>
     <title>Shimmer and Shine S3 Ep. 16</title>
     <desc>Nila, the mermaid, has always wanted to see Zahramay Falls, so the girls take her on a magical tour above water.   When the girls help the Dream Genie's apprentice deliver dreams, they accidentally swap Zeta's and Nazboo's.</desc>
     <icon src="https://10.com.au/ip/s3/2026/10/19/9e72ad631310acce4158eafa717c67f0-1467651.jpg"/>
-    <category>Kids</category>
-  </programme>
-  <programme channel="mjh-10-spongebobsquarepants" start="20270102105800 +0000" stop="20270102112300 +0000">
-    <title>SpongeBob SquarePants S7 Ep. 1</title>
-    <desc>Squidward becomes the star of his own TV show and Squidward tries to sabotage SpongeBob's big dance audition.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/05/11/e01784e91c908db224ee6b34cee63aa6-1428614.jpg"/>
-    <category>Kids</category>
-  </programme>
-  <programme channel="mjh-10-spongebobsquarepants" start="20270102112300 +0000" stop="20270102114700 +0000">
-    <title>SpongeBob SquarePants S7 Ep. 2</title>
-    <desc>Mr. Krabs tries to find enough food to feed Pearl as she goes through her growth spurt and later, after showering, SpongeBob gets stuck in his wringer.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/05/11/e01784e91c908db224ee6b34cee63aa6-1428614.jpg"/>
     <category>Kids</category>
   </programme>
   <programme channel="mjh-10-spongebobsquarepants" start="20270102114700 +0000" stop="20270102121000 +0000">
@@ -71136,18 +70592,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/05/11/e01784e91c908db224ee6b34cee63aa6-1428614.jpg"/>
     <category>Kids</category>
   </programme>
-  <programme channel="mjh-10-nicktoons" start="20270102110700 +0000" stop="20270102113700 +0000">
-    <title>Danny Phantom S3 Ep. 13</title>
-    <desc>From Butch Hartman, the creator of the hit Nicktoon The Fairly OddParents, Danny Phantom is the animated action/comedy story of 14-year-old Danny Fenton, who uses his razor-sharp wit and amazing ghost-like superpowers to transfo</desc>
-    <icon src="https://10.com.au/ip/s3/2026/07/09/ad72c9384afa03a697574ba1f288538e-1441230.jpg"/>
-    <category>Kids</category>
-  </programme>
-  <programme channel="mjh-10-nicktoons" start="20270102113700 +0000" stop="20270102120400 +0000">
-    <title>Danny Phantom S1 Ep. 11</title>
-    <desc>Danny and Sam find their platonic friendship turned forcibly romantic through the musical powers of Ember, a hard rocking girl ghost who feeds off the idol worship of teens.</desc>
-    <icon src="https://10.com.au/ip/s3/2026/07/09/ad72c9384afa03a697574ba1f288538e-1441230.jpg"/>
-    <category>Kids</category>
-  </programme>
   <programme channel="mjh-10-nicktoons" start="20270102120400 +0000" stop="20270102123000 +0000">
     <title>Sanjay and Craig S2 Ep. 5</title>
     <desc>Tufflips hosts a spooky, strange and shoddy half-hour Halloween special.</desc>
@@ -72302,18 +71746,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2026/10/13/e84a433907a028a31cefc04a7d4be1e2-1466970.jpg"/>
     <category>Kids</category>
   </programme>
-  <programme channel="mjh-10-nicktoons-90s" start="20270102111000 +0000" stop="20270102113400 +0000">
-    <title>The Angry Beavers S2 Ep. 1</title>
-    <desc>The boys learn the hard way that being on TV isn't all its cracked up to be when they let a renowned nature filmmaker film them.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/06/06/b9470e85852ad85f82fe60e4f735e0f2-1318972.jpg"/>
-    <category>Children &amp; Family</category>
-  </programme>
-  <programme channel="mjh-10-nicktoons-90s" start="20270102113400 +0000" stop="20270102115800 +0000">
-    <title>The Angry Beavers S1 Ep. 4</title>
-    <desc>Daggett saves cereal box-tops to get a street sweeper. Spawning salmon invade the beavers' lake.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/06/06/b9470e85852ad85f82fe60e4f735e0f2-1318972.jpg"/>
-    <category>Children &amp; Family</category>
-  </programme>
   <programme channel="mjh-10-nicktoons-90s" start="20270102115800 +0000" stop="20270102122500 +0000">
     <title>Hey Arnold! S1 Ep. 17</title>
     <desc>Eugene is falsely accused of pulling a fire alarm./Arnold becomes fascinated with the Book of World Records.</desc>
@@ -73406,18 +72838,6 @@ down.</desc>
     <icon src="https://10.com.au/ip/s3/2024/06/06/b9470e85852ad85f82fe60e4f735e0f2-1318972.jpg"/>
     <category>Children &amp; Family</category>
   </programme>
-  <programme channel="mjh-10-nickteen" start="20270102105200 +0000" stop="20270102112000 +0000">
-    <title>Nicky, Ricky, Dicky &amp; Dawn S1 Ep. 12</title>
-    <desc>The Quads have a contest to see who can go the longest without their favorite possessions, but they all quickly learn that giving up their security item is not as easy as it looks.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/06/04/6597b00aba5ae78a5fbef2ce85083b04-1318593.jpg"/>
-    <category>Children &amp; Family</category>
-  </programme>
-  <programme channel="mjh-10-nickteen" start="20270102112000 +0000" stop="20270102114700 +0000">
-    <title>Drake and Josh S2 Ep. 2</title>
-    <desc>Josh and Drake both get a job at the Movie Theater and works toward the coveted assistant manager position.</desc>
-    <icon src="https://10.com.au/ip/s3/2024/06/04/6597b00aba5ae78a5fbef2ce85083b04-1318593.jpg"/>
-    <category>Children &amp; Family</category>
-  </programme>
   <programme channel="mjh-10-nickteen" start="20270102114700 +0000" stop="20270102121400 +0000">
     <title>Drake and Josh S2 Ep. 4</title>
     <desc>Drake convinces Josh that in order to become cooler he must try out for the football team.</desc>
@@ -74491,24 +73911,6 @@ down.</desc>
     <desc>Now that Josh is no longer dating Mindy he wants to play the field and challenges Drake to a bet to see who can score more dates.</desc>
     <icon src="https://10.com.au/ip/s3/2024/06/04/6597b00aba5ae78a5fbef2ce85083b04-1318593.jpg"/>
     <category>Children &amp; Family</category>
-  </programme>
-  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="mjh-10-geckotv">
-    <title>Versamax</title>
-    <desc>The Versamax 5 in 1 tool system is perfect for DIY &amp; Home Improvements. Includes 5 attachments Drill/ Hammer attachment, Reciprocating Saw, Multi Tool, Spiral Saw and Impact Driver. Plus FREE air pump and 2nd 20v Powerful Battery.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/8272c3241685427b1888/image"/>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="mjh-10-geckotv">
-    <title>HydroCleaner XL</title>
-    <desc>HydroCleanerXL - Clean High &amp; Hard To Reach Places Safe, Fast &amp; Easy, With The Hydrocleaner Xl. This Ultra-Long Water Brush Is A Portable, Handheld Tool That Extends, Soaps, Scrubs, Cleans, Squeegees, And Rinses, All In One.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/22ca5d1dc5a347f4c237/image"/>
-    <rating>
-      <value>G</value>
-    </rating>
   </programme>
   <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="mjh-10-geckotv">
     <title>Pocket Hose Copper Head</title>
@@ -78734,15 +78136,6 @@ down.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20270102093500 +0000" stop="20270102114000 +0000" channel="mjh-sbs-sbst">
-    <title>Murder on the Orient Express</title>
-    <desc>A trip through Europe quickly unfolds into a race against time to solve a murder aboard a train. When an avalanche stops the Orient Express dead in its tracks, Hercule Poirot arrives to solve one of the most infamous crimes in history.</desc>
-    <category>Drama</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/85a0de48005c7f612118/image"/>
-    <rating>
-      <value>M</value>
-    </rating>
-  </programme>
   <programme start="20270102114000 +0000" stop="20270102123500 +0000" channel="mjh-sbs-sbst">
     <title>Inside Windsor Castle</title>
     <sub-title>Episode 1</sub-title>
@@ -81483,19 +80876,6 @@ down.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20270102102500 +0000" stop="20270102112500 +0000" channel="mjh-sbs-2syd">
-    <title>Beyond The Logo: The Story Behind Brands</title>
-    <sub-title>Nutella</sub-title>
-    <desc>How an Italian recipe became a worldwide obsession, building one of the most famous food brands on the planet.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/920a8827912feed97fe9/image"/>
-    <episode-num system="SxxExx">S01E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
   <programme start="20270102112500 +0000" stop="20270102121500 +0000" channel="mjh-sbs-2syd">
     <title>Adam Hills: The Last Leg</title>
     <sub-title>Christmas Special 2026</sub-title>
@@ -83974,19 +83354,6 @@ down.</desc>
     <episode-num system="SxxExx">S01E04</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <episode-num system="original-air-date">2027-01-09</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102104000 +0000" stop="20270102114000 +0000" channel="mjh-sbs-3syd">
-    <title>Into the Kitchen</title>
-    <sub-title>Perfect Balance</sub-title>
-    <desc>The youngest two-star chef in Europe for a long time, Rolf Fliegauf's 'Aroma Kitchen' combines fine craftsmanship with sophisticated individuality. His career emerged early on.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/ee6add8fb65a2b29569d/image"/>
-    <episode-num system="SxxExx">S01E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
     <rating>
       <value>PG</value>
     </rating>
@@ -87677,15 +87044,6 @@ down.</desc>
     <episode-num system="original-air-date">2027-01-09</episode-num>
     <rating>
       <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20270102093000 +0000" stop="20270102114500 +0000" channel="mjh-sbs-5nsw">
-    <title>The Fifth Element</title>
-    <desc>In the 23rd century, a cab driver unwittingly becomes the central figure in the search for a legendary cosmic weapon to keep a great extra-terrestrial evil and Zorg at bay. (Bruce Willis, Gary Oldman)</desc>
-    <category>Action &amp; Adventure</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/561c072b21ae5861be2b/image"/>
-    <rating>
-      <value>PG</value>
     </rating>
   </programme>
   <programme start="20270102114500 +0000" stop="20270102130500 +0000" channel="mjh-sbs-5nsw">
@@ -91679,12 +91037,6 @@ down.</desc>
       <value>M</value>
     </rating>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="mjh-sbs-sbs-radio-1">
-    <title>Japanese (RPT)</title>
-    <desc>Stay connected in Japanese to Australian news and conversations that matter to you. Balanced, impartial and without agenda from the SBS Japanese team.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/fcd9521a4b809aee5a9e/image"/>
-  </programme>
   <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="mjh-sbs-sbs-radio-1">
     <title>BBC</title>
     <desc>Live broadcasting of the BBC World Service. Program content may not reflect SBS standards.</desc>
@@ -92146,12 +91498,6 @@ down.</desc>
     <desc>Stay connected in Polish to Australian news and conversations that matter to you. Balanced, impartial and without agenda from the SBS Polish team.</desc>
     <category>News</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/163eae6d82cf93c10f4a/image"/>
-  </programme>
-  <programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="mjh-sbs-sbs-radio-2">
-    <title>Burmese (RPT)</title>
-    <desc>Stay connected in Burmese to Australian news and conversations that matter to you. Balanced, impartial and without agenda from the SBS Burmese team.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/45ce295a5252dcca9a1e/image"/>
   </programme>
   <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="mjh-sbs-sbs-radio-2">
     <title>BBC</title>
@@ -99822,58 +99168,6 @@ approach.</desc>
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102112500 +0000" channel="mjh-abc-tv-plus">
-    <title>Fresh Off the Boat</title>
-    <sub-title>Commencement</sub-title>
-    <desc>Jessica grapples with her vision of the future as the boys are each realising what their own goals are. (Final)</desc>
-    <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/5d1fc8e2ca468a63e920/image"/>
-    <episode-num system="SxxExx">S06E15</episode-num>
-    <episode-num system="xmltv_ns">5.14.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102112500 +0000" stop="20270102114500 +0000" channel="mjh-abc-tv-plus">
-    <title>Young Sheldon</title>
-    <sub-title>A Nuclear Reactor and a Boy Called Lovey</sub-title>
-    <desc>While Sheldon attempts to build a nuclear reactor, Georgie is heartbroken when he learns that Veronica has a boyfriend. Also, a university party gets heated when a colleague of Dr. Sturgis, flirts with Meemaw.</desc>
-    <category>Kids &amp; Family</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/ab445bc7685b564df85e/image"/>
-    <episode-num system="SxxExx">S02E13</episode-num>
-    <episode-num system="xmltv_ns">1.12.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102114500 +0000" stop="20270102115500 +0000" channel="mjh-abc-tv-plus">
-    <title>Mr. Bean: The Animated Series</title>
-    <sub-title>The Big Freeze</sub-title>
-    <desc>It's cold, the boiler is broken, and Mr. Bean has to get warm, fast.</desc>
-    <category>Kids &amp; Family</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/0cbe3e0277973991df98/image"/>
-    <episode-num system="SxxExx">S03E16</episode-num>
-    <episode-num system="xmltv_ns">2.15.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20270102115500 +0000" stop="20270102120500 +0000" channel="mjh-abc-tv-plus">
-    <title>Mr. Bean: The Animated Series</title>
-    <sub-title>Scrapper Cleans Up</sub-title>
-    <desc>Mr. Bean enters Scrapper into a beauty contest so that he can win First Prize: a trip with Irma to Paris.</desc>
-    <category>Kids &amp; Family</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/0cbe3e0277973991df98/image"/>
-    <episode-num system="SxxExx">S03E17</episode-num>
-    <episode-num system="xmltv_ns">2.16.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-  </programme>
   <programme start="20270102120500 +0000" stop="20270102123000 +0000" channel="mjh-abc-tv-plus">
     <title>The Pets Factor</title>
     <sub-title>Episode 1 of Season 4</sub-title>
@@ -102521,32 +101815,6 @@ approach.</desc>
     <episode-num system="original-air-date">2027-01-08</episode-num>
     <rating>
       <value>G</value>
-    </rating>
-  </programme>
-  <programme start="20270102093000 +0000" stop="20270102113500 +0000" channel="mjh-abc-me">
-    <title>Melbourne International Comedy Festival</title>
-    <sub-title>Melbourne Comedy Festival: The Gala</sub-title>
-    <desc>Lizzy Hoo hosts The Gala featuring Celia Pacquola, Nath Valvo, Tommy Little, He Huang, Tom Ballard, Emma Holland, Dilruk Jayasinha, Mel Buttle, Nazeem Hussain, Kirsty Webeck, Ray O'Leary, Felicity Ward and Rhys Nicholson.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/c9adc2d8a5ee726b0185/image"/>
-    <episode-num system="SxxExx">S2024E01</episode-num>
-    <episode-num system="xmltv_ns">2023.0.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>MA 15+</value>
-    </rating>
-  </programme>
-  <programme start="20270102113500 +0000" stop="20270102120500 +0000" channel="mjh-abc-me">
-    <title>Absolutely Fabulous</title>
-    <sub-title>Fashion</sub-title>
-    <desc>Edina is worried about her debut fashion show that she is organising and tries to prove to Saffy that she can function properly without alcohol.</desc>
-    <category>Comedy</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/242898a0408e8c0fb606/image"/>
-    <episode-num system="SxxExx">S01E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <rating>
-      <value>PG</value>
     </rating>
   </programme>
   <programme start="20270102120500 +0000" stop="20270102123500 +0000" channel="mjh-abc-me">
@@ -107126,26 +106394,6 @@ approach.</desc>
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="mjh-abc-news">
-    <title>ABC Late News Weekend</title>
-    <sub-title>Saturday 2 January 2027</sub-title>
-    <desc>When you need to know what's happening turn to ABC News for coverage you can trust. Lin Lin brings you the day's news by reporters in more locations across Australia, connecting communities and telling your stories.</desc>
-    <category>News</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4182b6c87a0c57163215/image"/>
-    <episode-num system="SxxExx">S2027E01</episode-num>
-    <episode-num system="xmltv_ns">2026.0.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-  </programme>
-  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="mjh-abc-news">
-    <title>7.30 Special</title>
-    <sub-title>Stories From Around The Globe</sub-title>
-    <desc>Britain is a modern paradox as many outside London fall into poverty. Australian band Breathe confronts bombings to give hope to an unlikely Ukrainian fanbase. Plus the most successful tech entrepreneur you've never heard of.</desc>
-    <category>Special Interest</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/6eb1a1f42d4a54b9cad3/image"/>
-    <episode-num system="SxxExx">S2026E02</episode-num>
-    <episode-num system="xmltv_ns">2025.1.</episode-num>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-  </programme>
   <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="mjh-abc-news">
     <title>ABC Late News</title>
     <sub-title>Saturday 2 January 2027</sub-title>
@@ -109697,18 +108945,6 @@ approach.</desc>
     <episode-num system="xmltv_ns">2026.2.</episode-num>
     <episode-num system="original-air-date">2027-01-09</episode-num>
   </programme>
-  <programme channel="mjh-bbc-news" start="20270102110000 +0000" stop="20270102113000 +0000">
-    <title>BBC News</title>
-    <desc>Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category>News</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_538338451_1_20240215T220846703Z_55.jpeg"/>
-  </programme>
-  <programme channel="mjh-bbc-news" start="20270102113000 +0000" stop="20270102120000 +0000">
-    <title>The Engineers: Flying at the Edge</title>
-    <desc>Aviation is being reimagined: vertical take-off passenger cars for cities, hydrogen-powered planes for zero-carbon travel, and hypersonic flights cutting London-Sydney to under two hours worldwide.</desc>
-    <category>News</category>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3310442637_0_20260810T013900654Z_1_imageprocessorclient-tvplus-linear-9468c5484-fj5gw.jpeg"/>
-  </programme>
   <programme channel="mjh-bbc-news" start="20270102120000 +0000" stop="20270102123000 +0000">
     <title>BBC News</title>
     <desc>Twenty-four hours a day, the latest national and international stories as they break.</desc>
@@ -110188,36 +109424,6 @@ approach.</desc>
     <desc>Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
     <category>Financial,News</category>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_541203139_2_20240430T123702997Z_1.jpeg"/>
-  </programme>
-  <programme start="20270102110934 +0000" stop="20270102113534 +0000" channel="mjh-redbull-tv">
-    <title>ACTION: Pushing Progression – Innovating Extreme Sports</title>
-    <desc>Tony Hawk and influential figures like Jason Paul and Pasha Petkuns tell the story of competitive freerunning.</desc>
-    <icon src="https://img.liiift.io/v1/DAM/FO3FAG1HQUZ741L07IW2.jpeg/a:p/im/MI202103100215_SeriesPackshot_2_3_SI202310180234.jpeg"/>
-    <episode-num system="original-air-date">2026-11-23 14:47:29</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FO3FAG1HQUZ741L07IW2.jpeg/a:p/im/MI202103100215_SeriesPackshot_2_3_SI202310180234.jpeg</image>
-  </programme>
-  <programme start="20270102113534 +0000" stop="20270102120210 +0000" channel="mjh-redbull-tv">
-    <title>ACTION: Pushing Progression – Innovating Extreme Sports</title>
-    <desc>Hear top stars like share what drives them to dive and take the world’s oldest extreme sport to new heights.</desc>
-    <icon src="https://img.liiift.io/v1/DAM/FONW0LDIT8I9L4HWKESW.jpeg/a:p/im/MI202112150389_Artwork_2_3_SI201906200360.jpeg"/>
-    <episode-num system="original-air-date">2026-11-23 13:55:29</episode-num>
-    <video>
-      <present>yes</present>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FONW0LDIT8I9L4HWKESW.jpeg/a:p/im/MI202112150389_Artwork_2_3_SI201906200360.jpeg</image>
   </programme>
   <programme start="20270102120210 +0000" stop="20270102122811 +0000" channel="mjh-redbull-tv">
     <title>ACTION: Pushing Progression – Innovating Extreme Sports</title>
@@ -110864,52 +110070,35 @@ approach.</desc>
     </audio>
     <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FOH0WN55GC8JQLR84TGM.jpeg/a:p/im/MI202012020377_SeriesPackshot_2_3_SI202310180234.jpeg</image>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="mjh-al-jazeera">
-    <title>News Live</title>
-    <desc>Up-to-date news and analysis from around the world.</desc>
-    <date>2027</date>
-    <category>News</category>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg"/>
-    <episode-num system="dd_progid">EPmac_sh_ptc1037923899.mac_ptc1691918646</episode-num>
-    <episode-num system="original-air-date">2026-12-26 11:07:42</episode-num>
+  <programme start="20270103102338 +0000" stop="20270103110016 +0000" channel="mjh-redbull-tv">
+    <title>ACTION: Veeco – Stories Behind Groundbreaking Films</title>
+    <desc>Discover untold stories behind Volcom's film library, from inception to adrenaline-fuelled execution.</desc>
+    <icon src="https://img.liiift.io/v1/DAM/FOEHAZEHI3QM5GMCF06R.jpeg/a:p/im/MI202402120487_Artwork_2_3_SI202101280020.jpeg"/>
+    <episode-num system="original-air-date">2026-11-23 12:34:34</episode-num>
     <video>
       <present>yes</present>
-      <quality>SDTV</quality>
+      <quality>HDTV</quality>
     </video>
     <audio>
       <present>yes</present>
       <stereo>stereo</stereo>
     </audio>
-    <live/>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/93DF9CAC-656A-4B35-A96BE5E690FA2AAA.jpg</image>
-    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/47F76E30-03EB-463C-B99341FBE5A3990A.jpg</image>
+    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FOEHAZEHI3QM5GMCF06R.jpeg/a:p/im/MI202402120487_Artwork_2_3_SI202101280020.jpeg</image>
   </programme>
-  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="mjh-al-jazeera">
-    <title>Inside Story</title>
-    <desc>Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-    <date>2027</date>
-    <category>News</category>
-    <icon src="https://images.skyone.co.nz/mac/479214/DAM/49BDDDF0-BF67-4534-928FDD8D60919D77.jpg"/>
-    <episode-num system="dd_progid">EP/15241971./59700821</episode-num>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="original-air-date">2026-12-25 11:37:46</episode-num>
+  <programme start="20270103110016 +0000" stop="20270103113246 +0000" channel="mjh-redbull-tv">
+    <title>SNOWBOARDING: Schnitzel Time 2 – No Return</title>
+    <desc>Riders push the limits of performance and personality in a high-energy ode to the sport's skill and passion.</desc>
+    <icon src="https://img.liiift.io/v1/DAM/FO5TG6SNDF6W7HDUHZRT.png/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/Schnitzel%20Time%202_portrait.jpg"/>
+    <episode-num system="original-air-date">2026-12-22 04:45:11</episode-num>
     <video>
       <present>yes</present>
-      <quality>SDTV</quality>
+      <quality>HDTV</quality>
     </video>
     <audio>
       <present>yes</present>
       <stereo>stereo</stereo>
     </audio>
-    <rating system="NZ">
-      <value>G</value>
-    </rating>
-    <image type="poster" size="3" orient="P">https://images.skyone.co.nz/mac/479214/DAM/49BDDDF0-BF67-4534-928FDD8D60919D77.jpg</image>
-    <image type="backdrop" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/15D0BE9E-8FDA-4E49-AED8C1326891B487.jpg</image>
-    <image type="still" size="3" orient="L">https://images.skyone.co.nz/mac/479214/DAM/F7B46FF0-DF22-42E2-8AF95F5DFA3D605D.jpg</image>
+    <image type="poster" size="3" orient="P">https://img.liiift.io/v1/DAM/FO5TG6SNDF6W7HDUHZRT.png/a:p/im:i:c_limit,w_1920,h_1080,f_jpg/Schnitzel%20Time%202_portrait.jpg</image>
   </programme>
   <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="mjh-al-jazeera">
     <title>Al Jazeera World</title>
